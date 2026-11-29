@@ -1213,32 +1213,32 @@
             },
             {
                 "fecha_torneo": "Fecha 13",
-                "fecha": "28/11/2026 11:00 HS",
+                "fecha": "28/11/2026 11:00 HS Finalizado",
                 "local": "FRO",
-                "goles_local": "-",
+                "goles_local": "3",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/5402.png?v=6",
                 "visitante": "PAR",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/59.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 13",
-                "fecha": "28/11/2026 14:00 HS",
+                "fecha": "28/11/2026 14:00 HS Finalizado",
                 "local": "TOR",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/536.png?v=6",
                 "visitante": "LAZ",
-                "goles_visita": "-",
+                "goles_visita": "2",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/53.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 13",
-                "fecha": "28/11/2026 16:45 HS",
+                "fecha": "28/11/2026 16:45 HS Finalizado",
                 "local": "INT",
-                "goles_local": "-",
+                "goles_local": "4",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/51.png?v=6",
                 "visitante": "GEN",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/725.png?v=6"
             },
             {
@@ -3807,17 +3807,30 @@
                 "posicion": "1",
                 "escudo": "https://statics-files.tycsports.com/escudos/53.png?v=6",
                 "equipo": "Lazio",
-                "puntos": "32",
-                "pj": "12",
-                "pg": "10",
+                "puntos": "35",
+                "pj": "13",
+                "pg": "11",
                 "pe": "2",
                 "pp": "0",
-                "gf": 28,
-                "gc": 9,
-                "dg": 19
+                "gf": 30,
+                "gc": 10,
+                "dg": 20
             },
             {
                 "posicion": "2",
+                "escudo": "https://statics-files.tycsports.com/escudos/51.png?v=6",
+                "equipo": "Inter",
+                "puntos": "32",
+                "pj": "13",
+                "pg": "10",
+                "pe": "2",
+                "pp": "1",
+                "gf": 36,
+                "gc": 17,
+                "dg": 19
+            },
+            {
+                "posicion": "3",
                 "escudo": "https://statics-files.tycsports.com/escudos/61.png?v=6",
                 "equipo": "Roma",
                 "puntos": "30",
@@ -3828,19 +3841,6 @@
                 "gf": 36,
                 "gc": 11,
                 "dg": 25
-            },
-            {
-                "posicion": "3",
-                "escudo": "https://statics-files.tycsports.com/escudos/51.png?v=6",
-                "equipo": "Inter",
-                "puntos": "29",
-                "pj": "12",
-                "pg": "9",
-                "pe": "2",
-                "pp": "1",
-                "gf": 32,
-                "gc": 17,
-                "dg": 15
             },
             {
                 "posicion": "4",
@@ -3870,6 +3870,19 @@
             },
             {
                 "posicion": "6",
+                "escudo": "https://statics-files.tycsports.com/escudos/5402.png?v=6",
+                "equipo": "Frosinone",
+                "puntos": "23",
+                "pj": "13",
+                "pg": "7",
+                "pe": "2",
+                "pp": "4",
+                "gf": 28,
+                "gc": 20,
+                "dg": 8
+            },
+            {
+                "posicion": "7",
                 "escudo": "https://statics-files.tycsports.com/escudos/52.png?v=6",
                 "equipo": "Juventus",
                 "puntos": "21",
@@ -3880,19 +3893,6 @@
                 "gf": 19,
                 "gc": 12,
                 "dg": 7
-            },
-            {
-                "posicion": "7",
-                "escudo": "https://statics-files.tycsports.com/escudos/5402.png?v=6",
-                "equipo": "Frosinone",
-                "puntos": "20",
-                "pj": "12",
-                "pg": "6",
-                "pe": "2",
-                "pp": "4",
-                "gf": 25,
-                "gc": 20,
-                "dg": 5
             },
             {
                 "posicion": "8",
@@ -3922,19 +3922,6 @@
             },
             {
                 "posicion": "10",
-                "escudo": "https://statics-files.tycsports.com/escudos/725.png?v=6",
-                "equipo": "Genoa",
-                "puntos": "16",
-                "pj": "12",
-                "pg": "5",
-                "pe": "1",
-                "pp": "6",
-                "gf": 13,
-                "gc": 16,
-                "dg": -3
-            },
-            {
-                "posicion": "11",
                 "escudo": "https://statics-files.tycsports.com/escudos/49.png?v=6",
                 "equipo": "Cagliari",
                 "puntos": "16",
@@ -3944,6 +3931,19 @@
                 "pp": "6",
                 "gf": 10,
                 "gc": 17,
+                "dg": -7
+            },
+            {
+                "posicion": "11",
+                "escudo": "https://statics-files.tycsports.com/escudos/725.png?v=6",
+                "equipo": "Genoa",
+                "puntos": "16",
+                "pj": "13",
+                "pg": "5",
+                "pe": "1",
+                "pp": "7",
+                "gf": 13,
+                "gc": 20,
                 "dg": -7
             },
             {
@@ -3964,13 +3964,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/536.png?v=6",
                 "equipo": "Torino",
                 "puntos": "14",
-                "pj": "12",
+                "pj": "13",
                 "pg": "4",
                 "pe": "2",
-                "pp": "6",
-                "gf": 15,
-                "gc": 18,
-                "dg": -3
+                "pp": "7",
+                "gf": 16,
+                "gc": 20,
+                "dg": -4
             },
             {
                 "posicion": "14",
@@ -4013,19 +4013,6 @@
             },
             {
                 "posicion": "17",
-                "escudo": "https://statics-files.tycsports.com/escudos/59.png?v=6",
-                "equipo": "Parma",
-                "puntos": "8",
-                "pj": "12",
-                "pg": "2",
-                "pe": "2",
-                "pp": "8",
-                "gf": 10,
-                "gc": 22,
-                "dg": -12
-            },
-            {
-                "posicion": "18",
                 "escudo": "https://statics-files.tycsports.com/escudos/2192.png?v=6",
                 "equipo": "Sassuolo",
                 "puntos": "8",
@@ -4035,6 +4022,19 @@
                 "pp": "8",
                 "gf": 16,
                 "gc": 31,
+                "dg": -15
+            },
+            {
+                "posicion": "18",
+                "escudo": "https://statics-files.tycsports.com/escudos/59.png?v=6",
+                "equipo": "Parma",
+                "puntos": "8",
+                "pj": "13",
+                "pg": "2",
+                "pe": "2",
+                "pp": "9",
+                "gf": 10,
+                "gc": 25,
                 "dg": -15
             },
             {
@@ -4078,6 +4078,12 @@
                 "goles": 11
             },
             {
+                "nombre": "Marcus Thuram",
+                "equipo": "Inter",
+                "escudo": "https://statics-files.tycsports.com/escudos/51.png",
+                "goles": 8
+            },
+            {
                 "nombre": "Antonio Raimondo",
                 "equipo": "Frosinone",
                 "escudo": "https://statics-files.tycsports.com/escudos/5402.png",
@@ -4093,12 +4099,6 @@
                 "nombre": "Tijjani Noslin",
                 "equipo": "Lazio",
                 "escudo": "https://statics-files.tycsports.com/escudos/53.png",
-                "goles": 6
-            },
-            {
-                "nombre": "Marcus Thuram",
-                "equipo": "Inter",
-                "escudo": "https://statics-files.tycsports.com/escudos/51.png",
                 "goles": 6
             },
             {
@@ -4120,15 +4120,15 @@
                 "goles": 6
             },
             {
-                "nombre": "Rodrigo Mora",
-                "equipo": "Roma",
-                "escudo": "https://statics-files.tycsports.com/escudos/61.png",
+                "nombre": "Adams, C.",
+                "equipo": "Torino",
+                "escudo": "https://statics-files.tycsports.com/escudos/536.png",
                 "goles": 5
             },
             {
-                "nombre": "Christian Pulisic",
-                "equipo": "Milan",
-                "escudo": "https://statics-files.tycsports.com/escudos/57.png",
+                "nombre": "Rodrigo Mora",
+                "equipo": "Roma",
+                "escudo": "https://statics-files.tycsports.com/escudos/61.png",
                 "goles": 5
             }
         ]

@@ -903,62 +903,62 @@
             },
             {
                 "fecha_torneo": "Fecha 11",
-                "fecha": "27/11/2026 16:30 HS",
+                "fecha": "27/11/2026 16:30 HS Finalizado",
                 "local": "WEB",
-                "goles_local": "-",
+                "goles_local": "3",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/721.png?v=6",
                 "visitante": "BMG",
-                "goles_visita": "-",
+                "goles_visita": "3",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/1259.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 11",
-                "fecha": "28/11/2026 11:30 HS",
+                "fecha": "28/11/2026 11:30 HS Finalizado",
                 "local": "COL",
-                "goles_local": "-",
+                "goles_local": "5",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/1258.png?v=6",
                 "visitante": "ELV",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/12120.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 11",
-                "fecha": "28/11/2026 11:30 HS",
+                "fecha": "28/11/2026 11:30 HS Finalizado",
                 "local": "HSV",
-                "goles_local": "-",
+                "goles_local": "0",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/712.png?v=6",
                 "visitante": "BAY",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/617.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 11",
-                "fecha": "28/11/2026 11:30 HS",
+                "fecha": "28/11/2026 11:30 HS Finalizado",
                 "local": "MAI",
-                "goles_local": "-",
+                "goles_local": "2",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/1718.png?v=6",
                 "visitante": "UNI",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/6286.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 11",
-                "fecha": "28/11/2026 11:30 HS",
+                "fecha": "28/11/2026 11:30 HS Finalizado",
                 "local": "PAD",
-                "goles_local": "-",
+                "goles_local": "8",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/5151.png?v=6",
                 "visitante": "SCH",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/711.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 11",
-                "fecha": "28/11/2026 14:30 HS",
+                "fecha": "28/11/2026 14:30 HS Primer Tiempo",
                 "local": "STU",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/718.png?v=6",
                 "visitante": "FRA",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/708.png?v=6"
             },
             {
@@ -3100,10 +3100,10 @@
                 "posicion": "2",
                 "escudo": "https://statics-files.tycsports.com/escudos/617.png?v=6",
                 "equipo": "Bayern Múnich",
-                "puntos": "22",
-                "pj": "10",
+                "puntos": "23",
+                "pj": "11",
                 "pg": "6",
-                "pe": "4",
+                "pe": "5",
                 "pp": "0",
                 "gf": 30,
                 "gc": 10,
@@ -3152,13 +3152,13 @@
                 "posicion": "6",
                 "escudo": "https://statics-files.tycsports.com/escudos/721.png?v=6",
                 "equipo": "Werder Bremen",
-                "puntos": "18",
-                "pj": "10",
+                "puntos": "19",
+                "pj": "11",
                 "pg": "5",
-                "pe": "3",
+                "pe": "4",
                 "pp": "2",
-                "gf": 21,
-                "gc": 15,
+                "gf": 24,
+                "gc": 18,
                 "dg": 6
             },
             {
@@ -3176,6 +3176,32 @@
             },
             {
                 "posicion": "8",
+                "escudo": "https://statics-files.tycsports.com/escudos/1258.png?v=6",
+                "equipo": "Colonia",
+                "puntos": "13",
+                "pj": "11",
+                "pg": "3",
+                "pe": "4",
+                "pp": "4",
+                "gf": 16,
+                "gc": 15,
+                "dg": 1
+            },
+            {
+                "posicion": "9",
+                "escudo": "https://statics-files.tycsports.com/escudos/5151.png?v=6",
+                "equipo": "SC Paderborn 07",
+                "puntos": "13",
+                "pj": "11",
+                "pg": "3",
+                "pe": "4",
+                "pp": "4",
+                "gf": 16,
+                "gc": 16,
+                "dg": 0
+            },
+            {
+                "posicion": "10",
                 "escudo": "https://statics-files.tycsports.com/escudos/718.png?v=6",
                 "equipo": "Stuttgart",
                 "puntos": "13",
@@ -3188,20 +3214,46 @@
                 "dg": 0
             },
             {
-                "posicion": "9",
-                "escudo": "https://statics-files.tycsports.com/escudos/12120.png?v=6",
-                "equipo": "Elversberg",
+                "posicion": "11",
+                "escudo": "https://statics-files.tycsports.com/escudos/1718.png?v=6",
+                "equipo": "Mainz",
                 "puntos": "13",
-                "pj": "10",
+                "pj": "11",
                 "pg": "4",
                 "pe": "1",
-                "pp": "5",
-                "gf": 17,
-                "gc": 19,
+                "pp": "6",
+                "gf": 21,
+                "gc": 23,
                 "dg": -2
             },
             {
-                "posicion": "10",
+                "posicion": "12",
+                "escudo": "https://statics-files.tycsports.com/escudos/12120.png?v=6",
+                "equipo": "Elversberg",
+                "puntos": "13",
+                "pj": "11",
+                "pg": "4",
+                "pe": "1",
+                "pp": "6",
+                "gf": 17,
+                "gc": 24,
+                "dg": -7
+            },
+            {
+                "posicion": "13",
+                "escudo": "https://statics-files.tycsports.com/escudos/712.png?v=6",
+                "equipo": "Hamburgo SV",
+                "puntos": "13",
+                "pj": "11",
+                "pg": "4",
+                "pe": "1",
+                "pp": "6",
+                "gf": 10,
+                "gc": 24,
+                "dg": -14
+            },
+            {
+                "posicion": "14",
                 "escudo": "https://statics-files.tycsports.com/escudos/3305.png?v=6",
                 "equipo": "Augsburg",
                 "puntos": "12",
@@ -3214,7 +3266,7 @@
                 "dg": 2
             },
             {
-                "posicion": "11",
+                "posicion": "15",
                 "escudo": "https://statics-files.tycsports.com/escudos/1260.png?v=6",
                 "equipo": "Hoffenheim",
                 "puntos": "12",
@@ -3227,94 +3279,42 @@
                 "dg": -2
             },
             {
-                "posicion": "12",
-                "escudo": "https://statics-files.tycsports.com/escudos/712.png?v=6",
-                "equipo": "Hamburgo SV",
-                "puntos": "12",
-                "pj": "10",
-                "pg": "4",
-                "pe": "0",
-                "pp": "6",
-                "gf": 10,
-                "gc": 24,
-                "dg": -14
-            },
-            {
-                "posicion": "13",
-                "escudo": "https://statics-files.tycsports.com/escudos/1718.png?v=6",
-                "equipo": "Mainz",
-                "puntos": "10",
-                "pj": "10",
-                "pg": "3",
-                "pe": "1",
-                "pp": "6",
-                "gf": 19,
-                "gc": 22,
-                "dg": -3
-            },
-            {
-                "posicion": "14",
-                "escudo": "https://statics-files.tycsports.com/escudos/1258.png?v=6",
-                "equipo": "Colonia",
-                "puntos": "10",
-                "pj": "10",
-                "pg": "2",
-                "pe": "4",
-                "pp": "4",
-                "gf": 11,
-                "gc": 15,
-                "dg": -4
-            },
-            {
-                "posicion": "15",
-                "escudo": "https://statics-files.tycsports.com/escudos/5151.png?v=6",
-                "equipo": "SC Paderborn 07",
-                "puntos": "10",
-                "pj": "10",
-                "pg": "2",
-                "pe": "4",
-                "pp": "4",
-                "gf": 8,
-                "gc": 15,
-                "dg": -7
-            },
-            {
                 "posicion": "16",
                 "escudo": "https://statics-files.tycsports.com/escudos/711.png?v=6",
                 "equipo": "Schalke 04",
                 "puntos": "7",
-                "pj": "10",
+                "pj": "11",
                 "pg": "1",
                 "pe": "4",
-                "pp": "5",
-                "gf": 5,
-                "gc": 11,
-                "dg": -6
+                "pp": "6",
+                "gf": 6,
+                "gc": 19,
+                "dg": -13
             },
             {
                 "posicion": "17",
                 "escudo": "https://statics-files.tycsports.com/escudos/6286.png?v=6",
                 "equipo": "Unión Berlín",
                 "puntos": "7",
-                "pj": "10",
+                "pj": "11",
                 "pg": "1",
                 "pe": "4",
-                "pp": "5",
-                "gf": 8,
-                "gc": 26,
-                "dg": -18
+                "pp": "6",
+                "gf": 9,
+                "gc": 28,
+                "dg": -19
             },
             {
                 "posicion": "18",
                 "escudo": "https://statics-files.tycsports.com/escudos/1259.png?v=6",
                 "equipo": "Borussia M.",
-                "puntos": "4",
-                "pj": "10",
+                "puntos": "5",
+                "pj": "11",
                 "pg": "1",
-                "pe": "1",
+                "pe": "2",
                 "pp": "8",
-                "gf": 12,
-                "gc": 26,
+                "gf": 15,
+                "gc": 29,
                 "dg": -14
             }
         ],
@@ -3323,13 +3323,19 @@
                 "nombre": "Niclas Füllkrug",
                 "equipo": "Werder Bremen",
                 "escudo": "https://statics-files.tycsports.com/escudos/721.png",
-                "goles": 10
+                "goles": 11
             },
             {
                 "nombre": "Patrik Schick",
                 "equipo": "Bayer Leverkusen",
                 "escudo": "https://statics-files.tycsports.com/escudos/706.png",
                 "goles": 9
+            },
+            {
+                "nombre": "Phillip Tietz",
+                "equipo": "Mainz",
+                "escudo": "https://statics-files.tycsports.com/escudos/1718.png",
+                "goles": 7
             },
             {
                 "nombre": "Michael Gregoritsch",
@@ -3356,15 +3362,15 @@
                 "goles": 6
             },
             {
-                "nombre": "Michael Olise",
-                "equipo": "Bayern Múnich",
-                "escudo": "https://statics-files.tycsports.com/escudos/617.png",
+                "nombre": "Said El Mala",
+                "equipo": "Colonia",
+                "escudo": "https://statics-files.tycsports.com/escudos/1258.png",
                 "goles": 6
             },
             {
-                "nombre": "Phillip Tietz",
-                "equipo": "Mainz",
-                "escudo": "https://statics-files.tycsports.com/escudos/1718.png",
+                "nombre": "Michael Olise",
+                "equipo": "Bayern Múnich",
+                "escudo": "https://statics-files.tycsports.com/escudos/617.png",
                 "goles": 6
             },
             {
@@ -3377,12 +3383,6 @@
                 "nombre": "Ermedin Demirovic",
                 "equipo": "Stuttgart",
                 "escudo": "https://statics-files.tycsports.com/escudos/718.png",
-                "goles": 5
-            },
-            {
-                "nombre": "Christopher Nkunku",
-                "equipo": "RB Leipzig",
-                "escudo": "https://statics-files.tycsports.com/escudos/6345.png",
                 "goles": 5
             }
         ]
