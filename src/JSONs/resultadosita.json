@@ -1243,42 +1243,42 @@
             },
             {
                 "fecha_torneo": "Fecha 13",
-                "fecha": "29/11/2026 08:30 HS",
+                "fecha": "29/11/2026 08:30 HS Finalizado",
                 "local": "UDI",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/64.png?v=6",
                 "visitante": "FIO",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/50.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 13",
-                "fecha": "29/11/2026 11:00 HS",
+                "fecha": "29/11/2026 11:00 HS Finalizado",
                 "local": "SAS",
-                "goles_local": "-",
+                "goles_local": "0",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/2192.png?v=6",
                 "visitante": "NAP",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/726.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 13",
-                "fecha": "29/11/2026 14:00 HS",
+                "fecha": "29/11/2026 14:00 HS Finalizado",
                 "local": "ROM",
-                "goles_local": "-",
+                "goles_local": "4",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/61.png?v=6",
                 "visitante": "MON",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/10452.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 13",
-                "fecha": "29/11/2026 16:45 HS",
+                "fecha": "29/11/2026 16:45 HS Finalizado",
                 "local": "COM",
-                "goles_local": "-",
+                "goles_local": "3",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/5826.png?v=6",
                 "visitante": "JUV",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/52.png?v=6"
             },
             {
@@ -3818,6 +3818,19 @@
             },
             {
                 "posicion": "2",
+                "escudo": "https://statics-files.tycsports.com/escudos/61.png?v=6",
+                "equipo": "Roma",
+                "puntos": "33",
+                "pj": "13",
+                "pg": "10",
+                "pe": "3",
+                "pp": "0",
+                "gf": 40,
+                "gc": 11,
+                "dg": 29
+            },
+            {
+                "posicion": "3",
                 "escudo": "https://statics-files.tycsports.com/escudos/51.png?v=6",
                 "equipo": "Inter",
                 "puntos": "32",
@@ -3830,20 +3843,20 @@
                 "dg": 19
             },
             {
-                "posicion": "3",
-                "escudo": "https://statics-files.tycsports.com/escudos/61.png?v=6",
-                "equipo": "Roma",
-                "puntos": "30",
-                "pj": "12",
+                "posicion": "4",
+                "escudo": "https://statics-files.tycsports.com/escudos/5826.png?v=6",
+                "equipo": "Como 1907",
+                "puntos": "29",
+                "pj": "13",
                 "pg": "9",
-                "pe": "3",
-                "pp": "0",
-                "gf": 36,
-                "gc": 11,
-                "dg": 25
+                "pe": "2",
+                "pp": "2",
+                "gf": 23,
+                "gc": 10,
+                "dg": 13
             },
             {
-                "posicion": "4",
+                "posicion": "5",
                 "escudo": "https://statics-files.tycsports.com/escudos/57.png?v=6",
                 "equipo": "Milan",
                 "puntos": "27",
@@ -3854,19 +3867,6 @@
                 "gf": 28,
                 "gc": 14,
                 "dg": 14
-            },
-            {
-                "posicion": "5",
-                "escudo": "https://statics-files.tycsports.com/escudos/5826.png?v=6",
-                "equipo": "Como 1907",
-                "puntos": "26",
-                "pj": "12",
-                "pg": "8",
-                "pe": "2",
-                "pp": "2",
-                "gf": 20,
-                "gc": 10,
-                "dg": 10
             },
             {
                 "posicion": "6",
@@ -3886,16 +3886,29 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/52.png?v=6",
                 "equipo": "Juventus",
                 "puntos": "21",
-                "pj": "12",
+                "pj": "13",
                 "pg": "6",
                 "pe": "3",
-                "pp": "3",
+                "pp": "4",
                 "gf": 19,
-                "gc": 12,
-                "dg": 7
+                "gc": 15,
+                "dg": 4
             },
             {
                 "posicion": "8",
+                "escudo": "https://statics-files.tycsports.com/escudos/726.png?v=6",
+                "equipo": "Napoli",
+                "puntos": "19",
+                "pj": "13",
+                "pg": "5",
+                "pe": "4",
+                "pp": "4",
+                "gf": 19,
+                "gc": 14,
+                "dg": 5
+            },
+            {
+                "posicion": "9",
                 "escudo": "https://statics-files.tycsports.com/escudos/46.png?v=6",
                 "equipo": "Bologna",
                 "puntos": "19",
@@ -3906,19 +3919,6 @@
                 "gf": 17,
                 "gc": 15,
                 "dg": 2
-            },
-            {
-                "posicion": "9",
-                "escudo": "https://statics-files.tycsports.com/escudos/726.png?v=6",
-                "equipo": "Napoli",
-                "puntos": "18",
-                "pj": "12",
-                "pg": "5",
-                "pe": "3",
-                "pp": "4",
-                "gf": 19,
-                "gc": 14,
-                "dg": 5
             },
             {
                 "posicion": "10",
@@ -3974,19 +3974,6 @@
             },
             {
                 "posicion": "14",
-                "escudo": "https://statics-files.tycsports.com/escudos/10452.png?v=6",
-                "equipo": "Monza",
-                "puntos": "10",
-                "pj": "12",
-                "pg": "3",
-                "pe": "1",
-                "pp": "8",
-                "gf": 20,
-                "gc": 25,
-                "dg": -5
-            },
-            {
-                "posicion": "15",
                 "escudo": "https://statics-files.tycsports.com/escudos/54.png?v=6",
                 "equipo": "Lecce",
                 "puntos": "10",
@@ -3999,33 +3986,59 @@
                 "dg": -13
             },
             {
+                "posicion": "15",
+                "escudo": "https://statics-files.tycsports.com/escudos/10452.png?v=6",
+                "equipo": "Monza",
+                "puntos": "10",
+                "pj": "13",
+                "pg": "3",
+                "pe": "1",
+                "pp": "9",
+                "gf": 20,
+                "gc": 29,
+                "dg": -9
+            },
+            {
                 "posicion": "16",
                 "escudo": "https://statics-files.tycsports.com/escudos/50.png?v=6",
                 "equipo": "Fiorentina",
                 "puntos": "9",
-                "pj": "12",
+                "pj": "13",
                 "pg": "2",
                 "pe": "3",
-                "pp": "7",
+                "pp": "8",
                 "gf": 17,
-                "gc": 28,
-                "dg": -11
+                "gc": 29,
+                "dg": -12
             },
             {
                 "posicion": "17",
+                "escudo": "https://statics-files.tycsports.com/escudos/64.png?v=6",
+                "equipo": "Udinese",
+                "puntos": "9",
+                "pj": "13",
+                "pg": "2",
+                "pe": "3",
+                "pp": "8",
+                "gf": 14,
+                "gc": 26,
+                "dg": -12
+            },
+            {
+                "posicion": "18",
                 "escudo": "https://statics-files.tycsports.com/escudos/2192.png?v=6",
                 "equipo": "Sassuolo",
-                "puntos": "8",
-                "pj": "12",
+                "puntos": "9",
+                "pj": "13",
                 "pg": "2",
-                "pe": "2",
+                "pe": "3",
                 "pp": "8",
                 "gf": 16,
                 "gc": 31,
                 "dg": -15
             },
             {
-                "posicion": "18",
+                "posicion": "19",
                 "escudo": "https://statics-files.tycsports.com/escudos/59.png?v=6",
                 "equipo": "Parma",
                 "puntos": "8",
@@ -4038,7 +4051,7 @@
                 "dg": -15
             },
             {
-                "posicion": "19",
+                "posicion": "20",
                 "escudo": "https://statics-files.tycsports.com/escudos/7232.png?v=6",
                 "equipo": "Venezia",
                 "puntos": "7",
@@ -4049,19 +4062,6 @@
                 "gf": 8,
                 "gc": 25,
                 "dg": -17
-            },
-            {
-                "posicion": "20",
-                "escudo": "https://statics-files.tycsports.com/escudos/64.png?v=6",
-                "equipo": "Udinese",
-                "puntos": "6",
-                "pj": "12",
-                "pg": "1",
-                "pe": "3",
-                "pp": "8",
-                "gf": 13,
-                "gc": 26,
-                "dg": -13
             }
         ],
         "goleadores": [
@@ -4069,7 +4069,7 @@
                 "nombre": "Donyell Malen",
                 "equipo": "Roma",
                 "escudo": "https://statics-files.tycsports.com/escudos/61.png",
-                "goles": 12
+                "goles": 13
             },
             {
                 "nombre": "Gustavo Varela",
@@ -4093,6 +4093,12 @@
                 "nombre": "Nikola Krstovic",
                 "equipo": "Atalanta",
                 "escudo": "https://statics-files.tycsports.com/escudos/45.png",
+                "goles": 7
+            },
+            {
+                "nombre": "Anastasios Douvikas",
+                "equipo": "Como 1907",
+                "escudo": "https://statics-files.tycsports.com/escudos/5826.png",
                 "goles": 7
             },
             {
@@ -4123,12 +4129,6 @@
                 "nombre": "Adams, C.",
                 "equipo": "Torino",
                 "escudo": "https://statics-files.tycsports.com/escudos/536.png",
-                "goles": 5
-            },
-            {
-                "nombre": "Rodrigo Mora",
-                "equipo": "Roma",
-                "escudo": "https://statics-files.tycsports.com/escudos/61.png",
                 "goles": 5
             }
         ]

@@ -553,12 +553,12 @@
             },
             {
                 "fecha_torneo": "Fecha 7",
-                "fecha": "19/09/2026 16:00 HS",
+                "fecha": "19/11/2026 15:00 HS Finalizado",
                 "local": "FER",
-                "goles_local": "-",
+                "goles_local": "2",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/10734.png?v=6",
                 "visitante": "RIV",
-                "goles_visita": "-",
+                "goles_visita": "3",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/6141.png?v=6"
             },
             {
@@ -633,12 +633,12 @@
             },
             {
                 "fecha_torneo": "Fecha 8",
-                "fecha": "23/09/2026 09:00 HS",
+                "fecha": "23/11/2026 10:00 HS Finalizado",
                 "local": "RIV",
-                "goles_local": "-",
+                "goles_local": "0",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/6141.png?v=6",
                 "visitante": "TAL",
-                "goles_visita": "-",
+                "goles_visita": "2",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/11974.png?v=6"
             },
             {
@@ -1153,17 +1153,17 @@
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "27/11/2026 15:00 HS",
+                "fecha": "28/11/2026 09:00 HS Finalizado",
                 "local": "FER",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/10734.png?v=6",
                 "visitante": "SAT",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/8142.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "30/11/2026 HS",
+                "fecha": "12/12/2026 HS",
                 "local": "TAL",
                 "goles_local": "-",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/11974.png?v=6",
@@ -1173,7 +1173,7 @@
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "30/11/2026 HS",
+                "fecha": "12/12/2026 HS",
                 "local": "SAN",
                 "goles_local": "-",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/6144.png?v=6",
@@ -1183,7 +1183,7 @@
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "30/11/2026 HS",
+                "fecha": "12/12/2026 HS",
                 "local": "RAC",
                 "goles_local": "-",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/8139.png?v=6",
@@ -1193,7 +1193,7 @@
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "30/11/2026 HS",
+                "fecha": "12/12/2026 HS",
                 "local": "RIV",
                 "goles_local": "-",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/6141.png?v=6",
@@ -1203,7 +1203,7 @@
             },
             {
                 "fecha_torneo": "Final",
-                "fecha": "29/11/2026 HS",
+                "fecha": "10/12/2026 HS",
                 "local": "",
                 "goles_local": "-",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/.png?v=6",
@@ -1228,6 +1228,19 @@
             },
             {
                 "posicion": "2",
+                "escudo": "https://statics-files.tycsports.com/escudos/11974.png?v=6",
+                "equipo": "Talleres",
+                "puntos": "30",
+                "pj": "14",
+                "pg": "9",
+                "pe": "3",
+                "pp": "2",
+                "gf": 24,
+                "gc": 10,
+                "dg": 14
+            },
+            {
+                "posicion": "3",
                 "escudo": "https://statics-files.tycsports.com/escudos/10938.png?v=6",
                 "equipo": "Banfield",
                 "puntos": "29",
@@ -1238,19 +1251,6 @@
                 "gf": 21,
                 "gc": 10,
                 "dg": 11
-            },
-            {
-                "posicion": "3",
-                "escudo": "https://statics-files.tycsports.com/escudos/11974.png?v=6",
-                "equipo": "Talleres",
-                "puntos": "27",
-                "pj": "13",
-                "pg": "8",
-                "pe": "3",
-                "pp": "2",
-                "gf": 22,
-                "gc": 10,
-                "dg": 12
             },
             {
                 "posicion": "4",
@@ -1308,30 +1308,43 @@
                 "posicion": "8",
                 "escudo": "https://statics-files.tycsports.com/escudos/10734.png?v=6",
                 "equipo": "Ferro",
-                "puntos": "20",
-                "pj": "13",
+                "puntos": "21",
+                "pj": "15",
                 "pg": "6",
-                "pe": "2",
-                "pp": "5",
-                "gf": 23,
-                "gc": 19,
-                "dg": 4
+                "pe": "3",
+                "pp": "6",
+                "gf": 26,
+                "gc": 23,
+                "dg": 3
             },
             {
                 "posicion": "9",
                 "escudo": "https://statics-files.tycsports.com/escudos/8142.png?v=6",
                 "equipo": "SATSAID",
-                "puntos": "20",
-                "pj": "14",
+                "puntos": "21",
+                "pj": "15",
                 "pg": "5",
-                "pe": "5",
+                "pe": "6",
                 "pp": "4",
-                "gf": 13,
-                "gc": 15,
+                "gf": 14,
+                "gc": 16,
                 "dg": -2
             },
             {
                 "posicion": "10",
+                "escudo": "https://statics-files.tycsports.com/escudos/6141.png?v=6",
+                "equipo": "River Plate",
+                "puntos": "20",
+                "pj": "13",
+                "pg": "6",
+                "pe": "2",
+                "pp": "5",
+                "gf": 19,
+                "gc": 16,
+                "dg": 3
+            },
+            {
+                "posicion": "11",
                 "escudo": "https://statics-files.tycsports.com/escudos/8138.png?v=6",
                 "equipo": "Lanús",
                 "puntos": "19",
@@ -1342,19 +1355,6 @@
                 "gf": 11,
                 "gc": 16,
                 "dg": -5
-            },
-            {
-                "posicion": "11",
-                "escudo": "https://statics-files.tycsports.com/escudos/6141.png?v=6",
-                "equipo": "River Plate",
-                "puntos": "17",
-                "pj": "11",
-                "pg": "5",
-                "pe": "2",
-                "pp": "4",
-                "gf": 16,
-                "gc": 12,
-                "dg": 4
             },
             {
                 "posicion": "12",
@@ -1430,9 +1430,21 @@
                 "goles": 11
             },
             {
+                "nombre": "Mercedes Diz",
+                "equipo": "River Plate",
+                "escudo": "https://statics-files.tycsports.com/escudos/6141.png",
+                "goles": 8
+            },
+            {
                 "nombre": "Julieta Lema",
                 "equipo": "Boca Juniors",
                 "escudo": "https://statics-files.tycsports.com/escudos/3499.png",
+                "goles": 8
+            },
+            {
+                "nombre": "Alicia Zaracho",
+                "equipo": "Ferro",
+                "escudo": "https://statics-files.tycsports.com/escudos/10734.png",
                 "goles": 8
             },
             {
@@ -1454,22 +1466,16 @@
                 "goles": 8
             },
             {
-                "nombre": "Mercedes Diz",
-                "equipo": "River Plate",
-                "escudo": "https://statics-files.tycsports.com/escudos/6141.png",
-                "goles": 7
-            },
-            {
-                "nombre": "Alicia Zaracho",
-                "equipo": "Ferro",
-                "escudo": "https://statics-files.tycsports.com/escudos/10734.png",
-                "goles": 7
-            },
-            {
                 "nombre": "Yamila Rodríguez",
                 "equipo": "Talleres",
                 "escudo": "https://statics-files.tycsports.com/escudos/11974.png",
                 "goles": 7
+            },
+            {
+                "nombre": "Eliana Stábile",
+                "equipo": "Talleres",
+                "escudo": "https://statics-files.tycsports.com/escudos/11974.png",
+                "goles": 6
             },
             {
                 "nombre": "Antonella Estigarribia",
@@ -1481,12 +1487,6 @@
                 "nombre": "Lara Lopez",
                 "equipo": "SATSAID",
                 "escudo": "https://statics-files.tycsports.com/escudos/8142.png",
-                "goles": 6
-            },
-            {
-                "nombre": "Emilse Albornos",
-                "equipo": "Unión de Santa Fe",
-                "escudo": "https://statics-files.tycsports.com/escudos/12384.png",
                 "goles": 6
             }
         ]

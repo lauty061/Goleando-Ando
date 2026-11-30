@@ -1343,22 +1343,22 @@
             },
             {
                 "fecha_torneo": "Fecha 14",
-                "fecha": "28/11/2026 17:00 HS",
+                "fecha": "28/11/2026 17:00 HS Finalizado",
                 "local": "RMA",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/39.png?v=6",
                 "visitante": "ALV",
-                "goles_visita": "-",
+                "goles_visita": "2",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/160.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 14",
-                "fecha": "29/11/2026 10:00 HS",
+                "fecha": "29/11/2026 10:00 HS Segundo Tiempo",
                 "local": "VAL",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/42.png?v=6",
                 "visitante": "OSA",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/37.png?v=6"
             },
             {
@@ -3834,13 +3834,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/39.png?v=6",
                 "equipo": "Real Madrid",
                 "puntos": "33",
-                "pj": "13",
+                "pj": "14",
                 "pg": "11",
                 "pe": "0",
-                "pp": "2",
-                "gf": 33,
-                "gc": 11,
-                "dg": 22
+                "pp": "3",
+                "gf": 34,
+                "gc": 13,
+                "dg": 21
             },
             {
                 "posicion": "4",
@@ -3896,6 +3896,19 @@
             },
             {
                 "posicion": "8",
+                "escudo": "https://statics-files.tycsports.com/escudos/160.png?v=6",
+                "equipo": "Alavés",
+                "puntos": "19",
+                "pj": "14",
+                "pg": "5",
+                "pe": "4",
+                "pp": "5",
+                "gf": 20,
+                "gc": 19,
+                "dg": 1
+            },
+            {
+                "posicion": "9",
                 "escudo": "https://statics-files.tycsports.com/escudos/41.png?v=6",
                 "equipo": "Sevilla",
                 "puntos": "19",
@@ -3906,19 +3919,6 @@
                 "gf": 18,
                 "gc": 20,
                 "dg": -2
-            },
-            {
-                "posicion": "9",
-                "escudo": "https://statics-files.tycsports.com/escudos/160.png?v=6",
-                "equipo": "Alavés",
-                "puntos": "16",
-                "pj": "13",
-                "pg": "4",
-                "pe": "4",
-                "pp": "5",
-                "gf": 18,
-                "gc": 18,
-                "dg": 0
             },
             {
                 "posicion": "10",
@@ -4075,7 +4075,7 @@
                 "nombre": "Kylian Mbappé",
                 "equipo": "Real Madrid",
                 "escudo": "https://statics-files.tycsports.com/escudos/39.png",
-                "goles": 13
+                "goles": 14
             },
             {
                 "nombre": "Mohamed Zabiri",
