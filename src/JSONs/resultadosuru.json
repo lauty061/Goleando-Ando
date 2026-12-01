@@ -1153,53 +1153,83 @@
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "20/11/2026 16:30 HS",
+                "fecha": "20/11/2026 16:30 HS Finalizado",
                 "local": "LIV",
-                "goles_local": "-",
+                "goles_local": "0",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/191.png?v=6",
                 "visitante": "WAN",
-                "goles_visita": "-",
+                "goles_visita": "2",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/200.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "20/11/2026 16:30 HS",
+                "fecha": "20/11/2026 16:30 HS Finalizado",
                 "local": "CER",
-                "goles_local": "-",
+                "goles_local": "2",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/188.png?v=6",
                 "visitante": "NAC",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/83.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "20/11/2026 16:30 HS",
+                "fecha": "20/11/2026 16:30 HS Finalizado",
                 "local": "RCM",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/964.png?v=6",
                 "visitante": "CEN",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/273.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "23/11/2026 16:30 HS",
+                "fecha": "23/11/2026 16:30 HS Finalizado",
                 "local": "JUV",
-                "goles_local": "-",
+                "goles_local": "0",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/771.png?v=6",
                 "visitante": "DEF",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/110.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "23/11/2026 19:30 HS",
+                "fecha": "23/11/2026 19:30 HS Finalizado",
                 "local": "ALB",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/7557.png?v=6",
                 "visitante": "DAN",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/72.png?v=6"
+            },
+            {
+                "fecha_torneo": "Semifinal",
+                "fecha": "27/11/2026 20:30 HS Finalizado",
+                "local": "RCM",
+                "goles_local": "2",
+                "escudo_local": "https://statics-files.tycsports.com/escudos/964.png?v=6",
+                "visitante": "LIV",
+                "goles_visita": "2",
+                "escudo_visita": "https://statics-files.tycsports.com/escudos/191.png?v=6"
+            },
+            {
+                "fecha_torneo": "Final",
+                "fecha": "03/12/2026 20:00 HS",
+                "local": "LIV",
+                "goles_local": "-",
+                "escudo_local": "https://statics-files.tycsports.com/escudos/191.png?v=6",
+                "visitante": "PEÑ",
+                "goles_visita": "-",
+                "escudo_visita": "https://statics-files.tycsports.com/escudos/98.png?v=6"
+            },
+            {
+                "fecha_torneo": "Final",
+                "fecha": "06/12/2026 19:00 HS",
+                "local": "PEÑ",
+                "goles_local": "-",
+                "escudo_local": "https://statics-files.tycsports.com/escudos/98.png?v=6",
+                "visitante": "LIV",
+                "goles_visita": "-",
+                "escudo_visita": "https://statics-files.tycsports.com/escudos/191.png?v=6"
             }
         ],
         "tabla_posiciones": [
@@ -1208,13 +1238,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/191.png?v=6",
                 "equipo": "Liverpool (U)",
                 "puntos": "33",
-                "pj": "14",
+                "pj": "15",
                 "pg": "10",
                 "pe": "3",
-                "pp": "1",
+                "pp": "2",
                 "gf": 24,
-                "gc": 9,
-                "dg": 15
+                "gc": 11,
+                "dg": 13
             },
             {
                 "posicion": "2",
@@ -1234,13 +1264,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/83.png?v=6",
                 "equipo": "Nacional",
                 "puntos": "27",
-                "pj": "14",
+                "pj": "15",
                 "pg": "8",
                 "pe": "3",
-                "pp": "3",
+                "pp": "4",
                 "gf": 20,
-                "gc": 14,
-                "dg": 6
+                "gc": 16,
+                "dg": 4
             },
             {
                 "posicion": "4",
@@ -1257,6 +1287,32 @@
             },
             {
                 "posicion": "5",
+                "escudo": "https://statics-files.tycsports.com/escudos/188.png?v=6",
+                "equipo": "Cerro",
+                "puntos": "24",
+                "pj": "15",
+                "pg": "7",
+                "pe": "3",
+                "pp": "5",
+                "gf": 18,
+                "gc": 19,
+                "dg": -1
+            },
+            {
+                "posicion": "6",
+                "escudo": "https://statics-files.tycsports.com/escudos/964.png?v=6",
+                "equipo": "Racing (U)",
+                "puntos": "23",
+                "pj": "15",
+                "pg": "6",
+                "pe": "5",
+                "pp": "4",
+                "gf": 21,
+                "gc": 16,
+                "dg": 5
+            },
+            {
+                "posicion": "7",
                 "escudo": "https://statics-files.tycsports.com/escudos/959.png?v=6",
                 "equipo": "Maldonado",
                 "puntos": "22",
@@ -1269,7 +1325,20 @@
                 "dg": 6
             },
             {
-                "posicion": "6",
+                "posicion": "8",
+                "escudo": "https://statics-files.tycsports.com/escudos/200.png?v=6",
+                "equipo": "Wanderers",
+                "puntos": "22",
+                "pj": "15",
+                "pg": "6",
+                "pe": "4",
+                "pp": "5",
+                "gf": 18,
+                "gc": 20,
+                "dg": -2
+            },
+            {
+                "posicion": "9",
                 "escudo": "https://statics-files.tycsports.com/escudos/510.png?v=6",
                 "equipo": "Progreso",
                 "puntos": "21",
@@ -1282,56 +1351,17 @@
                 "dg": -2
             },
             {
-                "posicion": "7",
-                "escudo": "https://statics-files.tycsports.com/escudos/188.png?v=6",
-                "equipo": "Cerro",
-                "puntos": "21",
-                "pj": "14",
-                "pg": "6",
-                "pe": "3",
-                "pp": "5",
-                "gf": 16,
-                "gc": 19,
-                "dg": -3
-            },
-            {
-                "posicion": "8",
-                "escudo": "https://statics-files.tycsports.com/escudos/964.png?v=6",
-                "equipo": "Racing (U)",
-                "puntos": "20",
-                "pj": "14",
-                "pg": "5",
-                "pe": "5",
-                "pp": "4",
-                "gf": 20,
-                "gc": 16,
-                "dg": 4
-            },
-            {
-                "posicion": "9",
-                "escudo": "https://statics-files.tycsports.com/escudos/200.png?v=6",
-                "equipo": "Wanderers",
-                "puntos": "19",
-                "pj": "14",
-                "pg": "5",
-                "pe": "4",
-                "pp": "5",
-                "gf": 16,
-                "gc": 20,
-                "dg": -4
-            },
-            {
                 "posicion": "10",
                 "escudo": "https://statics-files.tycsports.com/escudos/771.png?v=6",
                 "equipo": "Juventud",
                 "puntos": "18",
-                "pj": "14",
+                "pj": "15",
                 "pg": "4",
                 "pe": "6",
-                "pp": "4",
+                "pp": "5",
                 "gf": 13,
-                "gc": 12,
-                "dg": 1
+                "gc": 13,
+                "dg": 0
             },
             {
                 "posicion": "11",
@@ -1348,55 +1378,55 @@
             },
             {
                 "posicion": "12",
-                "escudo": "https://statics-files.tycsports.com/escudos/7557.png?v=6",
-                "equipo": "Albion",
-                "puntos": "14",
-                "pj": "14",
+                "escudo": "https://statics-files.tycsports.com/escudos/110.png?v=6",
+                "equipo": "Defensor Sporting",
+                "puntos": "16",
+                "pj": "15",
                 "pg": "4",
-                "pe": "2",
-                "pp": "8",
-                "gf": 16,
-                "gc": 21,
-                "dg": -5
+                "pe": "4",
+                "pp": "7",
+                "gf": 18,
+                "gc": 24,
+                "dg": -6
             },
             {
                 "posicion": "13",
-                "escudo": "https://statics-files.tycsports.com/escudos/110.png?v=6",
-                "equipo": "Defensor Sporting",
-                "puntos": "13",
-                "pj": "14",
-                "pg": "3",
-                "pe": "4",
-                "pp": "7",
+                "escudo": "https://statics-files.tycsports.com/escudos/7557.png?v=6",
+                "equipo": "Albion",
+                "puntos": "15",
+                "pj": "15",
+                "pg": "4",
+                "pe": "3",
+                "pp": "8",
                 "gf": 17,
-                "gc": 24,
-                "dg": -7
+                "gc": 22,
+                "dg": -5
             },
             {
                 "posicion": "14",
-                "escudo": "https://statics-files.tycsports.com/escudos/273.png?v=6",
-                "equipo": "Central Español",
+                "escudo": "https://statics-files.tycsports.com/escudos/72.png?v=6",
+                "equipo": "Danubio",
                 "puntos": "11",
-                "pj": "14",
-                "pg": "3",
-                "pe": "2",
-                "pp": "9",
+                "pj": "15",
+                "pg": "2",
+                "pe": "5",
+                "pp": "8",
                 "gf": 9,
-                "gc": 22,
-                "dg": -13
+                "gc": 18,
+                "dg": -9
             },
             {
                 "posicion": "15",
-                "escudo": "https://statics-files.tycsports.com/escudos/72.png?v=6",
-                "equipo": "Danubio",
-                "puntos": "10",
-                "pj": "14",
-                "pg": "2",
-                "pe": "4",
-                "pp": "8",
-                "gf": 8,
-                "gc": 17,
-                "dg": -9
+                "escudo": "https://statics-files.tycsports.com/escudos/273.png?v=6",
+                "equipo": "Central Español",
+                "puntos": "11",
+                "pj": "15",
+                "pg": "3",
+                "pe": "2",
+                "pp": "10",
+                "gf": 9,
+                "gc": 23,
+                "dg": -14
             },
             {
                 "posicion": "16",
@@ -1423,7 +1453,7 @@
                 "nombre": "Álvaro López",
                 "equipo": "Albion",
                 "escudo": "https://statics-files.tycsports.com/escudos/7557.png",
-                "goles": 17
+                "goles": 18
             },
             {
                 "nombre": "Matías Arezo",
@@ -1450,15 +1480,15 @@
                 "goles": 12
             },
             {
-                "nombre": "Nahuel López",
-                "equipo": "Progreso",
-                "escudo": "https://statics-files.tycsports.com/escudos/510.png",
-                "goles": 11
-            },
-            {
                 "nombre": "Luciano Cosentino",
                 "equipo": "Wanderers",
                 "escudo": "https://statics-files.tycsports.com/escudos/200.png",
+                "goles": 12
+            },
+            {
+                "nombre": "Nahuel López",
+                "equipo": "Progreso",
+                "escudo": "https://statics-files.tycsports.com/escudos/510.png",
                 "goles": 11
             },
             {

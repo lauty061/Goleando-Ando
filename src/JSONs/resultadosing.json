@@ -1203,12 +1203,12 @@
             },
             {
                 "fecha_torneo": "Fecha 13",
-                "fecha": "01/12/2026 17:00 HS",
+                "fecha": "01/12/2026 17:00 HS Finalizado",
                 "local": "COV",
-                "goles_local": "-",
+                "goles_local": "2",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/7584.png?v=6",
                 "visitante": "IPS",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/2252.png?v=6"
             },
             {
@@ -3974,6 +3974,19 @@
             },
             {
                 "posicion": "14",
+                "escudo": "https://statics-files.tycsports.com/escudos/7584.png?v=6",
+                "equipo": "Coventry City",
+                "puntos": "15",
+                "pj": "13",
+                "pg": "5",
+                "pe": "0",
+                "pp": "8",
+                "gf": 15,
+                "gc": 24,
+                "dg": -9
+            },
+            {
+                "posicion": "15",
                 "escudo": "https://statics-files.tycsports.com/escudos/3295.png?v=6",
                 "equipo": "Nottingham Forest",
                 "puntos": "12",
@@ -3986,30 +3999,17 @@
                 "dg": -5
             },
             {
-                "posicion": "15",
+                "posicion": "16",
                 "escudo": "https://statics-files.tycsports.com/escudos/2252.png?v=6",
                 "equipo": "Ipswich Town",
                 "puntos": "12",
-                "pj": "12",
+                "pj": "13",
                 "pg": "3",
                 "pe": "3",
-                "pp": "6",
+                "pp": "7",
                 "gf": 17,
-                "gc": 24,
-                "dg": -7
-            },
-            {
-                "posicion": "16",
-                "escudo": "https://statics-files.tycsports.com/escudos/7584.png?v=6",
-                "equipo": "Coventry City",
-                "puntos": "12",
-                "pj": "12",
-                "pg": "4",
-                "pe": "0",
-                "pp": "8",
-                "gf": 13,
-                "gc": 24,
-                "dg": -11
+                "gc": 26,
+                "dg": -9
             },
             {
                 "posicion": "17",
