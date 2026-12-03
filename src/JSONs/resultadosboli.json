@@ -2163,62 +2163,62 @@
             },
             {
                 "fecha_torneo": "Fecha 28",
-                "fecha": "01/12/2026 16:00 HS",
+                "fecha": "01/12/2026 16:00 HS Finalizado",
                 "local": "TRO",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/12013.png?v=6",
                 "visitante": "ABB",
-                "goles_visita": "-",
+                "goles_visita": "5",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/12012.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 28",
-                "fecha": "01/12/2026 18:15 HS",
+                "fecha": "01/12/2026 18:15 HS Finalizado",
                 "local": "TOM",
-                "goles_local": "-",
+                "goles_local": "0",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/10529.png?v=6",
                 "visitante": "CDG",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/938.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 28",
-                "fecha": "01/12/2026 20:30 HS",
+                "fecha": "01/12/2026 21:30 HS Finalizado",
                 "local": "RPO",
-                "goles_local": "-",
+                "goles_local": "0",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/233.png?v=6",
                 "visitante": "TIN",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/7357.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 28",
-                "fecha": "02/12/2026 16:00 HS",
+                "fecha": "02/12/2026 16:00 HS Finalizado",
                 "local": "ALW",
-                "goles_local": "-",
+                "goles_local": "6",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/3254.png?v=6",
                 "visitante": "BLO",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/229.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 28",
-                "fecha": "02/12/2026 19:30 HS",
+                "fecha": "02/12/2026 19:30 HS Finalizado",
                 "local": "STR",
-                "goles_local": "-",
+                "goles_local": "2",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/74.png?v=6",
                 "visitante": "NAP",
-                "goles_visita": "-",
+                "goles_visita": "2",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/1657.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 28",
-                "fecha": "02/12/2026 21:30 HS",
+                "fecha": "02/12/2026 21:30 HS Primer Tiempo",
                 "local": "ORI",
-                "goles_local": "-",
+                "goles_local": "0",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/97.png?v=6",
                 "visitante": "BOL",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/70.png?v=6"
             },
             {
@@ -2405,6 +2405,19 @@
         "tabla_posiciones": [
             {
                 "posicion": "1",
+                "escudo": "https://statics-files.tycsports.com/escudos/3254.png?v=6",
+                "equipo": "Always Ready",
+                "puntos": "64",
+                "pj": "28",
+                "pg": "19",
+                "pe": "7",
+                "pp": "2",
+                "gf": 72,
+                "gc": 21,
+                "dg": 51
+            },
+            {
+                "posicion": "2",
                 "escudo": "https://statics-files.tycsports.com/escudos/70.png?v=6",
                 "equipo": "Bolívar",
                 "puntos": "61",
@@ -2417,29 +2430,16 @@
                 "dg": 36
             },
             {
-                "posicion": "2",
-                "escudo": "https://statics-files.tycsports.com/escudos/3254.png?v=6",
-                "equipo": "Always Ready",
-                "puntos": "61",
-                "pj": "27",
-                "pg": "18",
-                "pe": "7",
-                "pp": "2",
-                "gf": 66,
-                "gc": 21,
-                "dg": 45
-            },
-            {
                 "posicion": "3",
                 "escudo": "https://statics-files.tycsports.com/escudos/74.png?v=6",
                 "equipo": "The Strongest",
-                "puntos": "51",
-                "pj": "27",
+                "puntos": "52",
+                "pj": "28",
                 "pg": "15",
-                "pe": "6",
+                "pe": "7",
                 "pp": "6",
-                "gf": 51,
-                "gc": 31,
+                "gf": 53,
+                "gc": 33,
                 "dg": 20
             },
             {
@@ -2447,13 +2447,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/233.png?v=6",
                 "equipo": "Real Potosí",
                 "puntos": "46",
-                "pj": "27",
+                "pj": "28",
                 "pg": "12",
                 "pe": "10",
-                "pp": "5",
+                "pp": "6",
                 "gf": 36,
-                "gc": 20,
-                "dg": 16
+                "gc": 21,
+                "dg": 15
             },
             {
                 "posicion": "5",
@@ -2485,23 +2485,23 @@
                 "posicion": "7",
                 "escudo": "https://statics-files.tycsports.com/escudos/1657.png?v=6",
                 "equipo": "Nacional Potosí",
-                "puntos": "39",
-                "pj": "27",
+                "puntos": "40",
+                "pj": "28",
                 "pg": "11",
-                "pe": "6",
+                "pe": "7",
                 "pp": "10",
-                "gf": 47,
-                "gc": 34,
+                "gf": 49,
+                "gc": 36,
                 "dg": 13
             },
             {
                 "posicion": "8",
                 "escudo": "https://statics-files.tycsports.com/escudos/938.png?v=6",
                 "equipo": "Guabirá",
-                "puntos": "36",
-                "pj": "27",
+                "puntos": "37",
+                "pj": "28",
                 "pg": "10",
-                "pe": "6",
+                "pe": "7",
                 "pp": "11",
                 "gf": 43,
                 "gc": 52,
@@ -2525,39 +2525,39 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/229.png?v=6",
                 "equipo": "Blooming",
                 "puntos": "34",
-                "pj": "27",
+                "pj": "28",
                 "pg": "8",
                 "pe": "10",
-                "pp": "9",
+                "pp": "10",
                 "gf": 35,
-                "gc": 31,
-                "dg": 4
+                "gc": 37,
+                "dg": -2
             },
             {
                 "posicion": "11",
-                "escudo": "https://statics-files.tycsports.com/escudos/12013.png?v=6",
-                "equipo": "Totora Real Oruro",
+                "escudo": "https://statics-files.tycsports.com/escudos/7357.png?v=6",
+                "equipo": "U. de Vinto",
                 "puntos": "31",
-                "pj": "27",
+                "pj": "28",
                 "pg": "9",
                 "pe": "4",
-                "pp": "14",
-                "gf": 42,
-                "gc": 65,
-                "dg": -23
+                "pp": "15",
+                "gf": 38,
+                "gc": 49,
+                "dg": -11
             },
             {
                 "posicion": "12",
-                "escudo": "https://statics-files.tycsports.com/escudos/7357.png?v=6",
-                "equipo": "U. de Vinto",
-                "puntos": "28",
-                "pj": "27",
-                "pg": "8",
+                "escudo": "https://statics-files.tycsports.com/escudos/12013.png?v=6",
+                "equipo": "Totora Real Oruro",
+                "puntos": "31",
+                "pj": "28",
+                "pg": "9",
                 "pe": "4",
                 "pp": "15",
-                "gf": 37,
-                "gc": 49,
-                "dg": -12
+                "gf": 43,
+                "gc": 70,
+                "dg": -27
             },
             {
                 "posicion": "13",
@@ -2576,23 +2576,23 @@
                 "posicion": "14",
                 "escudo": "https://statics-files.tycsports.com/escudos/12012.png?v=6",
                 "equipo": "ABB",
-                "puntos": "23",
-                "pj": "27",
-                "pg": "7",
+                "puntos": "26",
+                "pj": "28",
+                "pg": "8",
                 "pe": "2",
                 "pp": "18",
-                "gf": 39,
-                "gc": 59,
-                "dg": -20
+                "gf": 44,
+                "gc": 60,
+                "dg": -16
             },
             {
                 "posicion": "15",
                 "escudo": "https://statics-files.tycsports.com/escudos/10529.png?v=6",
                 "equipo": "Real Tomayapo",
-                "puntos": "23",
-                "pj": "27",
+                "puntos": "24",
+                "pj": "28",
                 "pg": "6",
-                "pe": "5",
+                "pe": "6",
                 "pp": "16",
                 "gf": 20,
                 "gc": 48,
@@ -2617,7 +2617,7 @@
                 "nombre": "Enrique Triverio",
                 "equipo": "Always Ready",
                 "escudo": "https://statics-files.tycsports.com/escudos/3254.png",
-                "goles": 22
+                "goles": 23
             },
             {
                 "nombre": "Juan Fajardo",
@@ -2668,15 +2668,15 @@
                 "goles": 9
             },
             {
+                "nombre": "Jaime Arrascaita",
+                "equipo": "The Strongest",
+                "escudo": "https://statics-files.tycsports.com/escudos/74.png",
+                "goles": 9
+            },
+            {
                 "nombre": "Bayron Garcés",
                 "equipo": "Blooming",
                 "escudo": "https://statics-files.tycsports.com/escudos/229.png",
-                "goles": 8
-            },
-            {
-                "nombre": "Nahuel Roldan",
-                "equipo": "Oriente Petrolero",
-                "escudo": "https://statics-files.tycsports.com/escudos/97.png",
                 "goles": 8
             }
         ]
