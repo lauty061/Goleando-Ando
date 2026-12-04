@@ -1263,22 +1263,22 @@
             },
             {
                 "fecha_torneo": "Fecha 22",
-                "fecha": "02/12/2026 19:00 HS",
+                "fecha": "02/12/2026 19:00 HS Finalizado",
                 "local": "REC",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/7699.png?v=6",
                 "visitante": "LUQ",
-                "goles_visita": "-",
+                "goles_visita": "3",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/213.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 22",
-                "fecha": "03/12/2026 19:00 HS",
+                "fecha": "03/12/2026 19:00 HS Finalizado",
                 "local": "RÑU",
-                "goles_local": "-",
+                "goles_local": "2",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/1029.png?v=6",
                 "visitante": "CER",
-                "goles_visita": "-",
+                "goles_visita": "3",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/77.png?v=6"
             },
             {
@@ -1405,17 +1405,30 @@
                 "posicion": "7",
                 "escudo": "https://statics-files.tycsports.com/escudos/77.png?v=6",
                 "equipo": "Cerro Porteño",
-                "puntos": "28",
-                "pj": "21",
-                "pg": "8",
+                "puntos": "31",
+                "pj": "22",
+                "pg": "9",
                 "pe": "4",
                 "pp": "9",
-                "gf": 25,
-                "gc": 24,
-                "dg": 1
+                "gf": 28,
+                "gc": 26,
+                "dg": 2
             },
             {
                 "posicion": "8",
+                "escudo": "https://statics-files.tycsports.com/escudos/213.png?v=6",
+                "equipo": "Sportivo Luqueño",
+                "puntos": "25",
+                "pj": "22",
+                "pg": "8",
+                "pe": "1",
+                "pp": "13",
+                "gf": 29,
+                "gc": 37,
+                "dg": -8
+            },
+            {
+                "posicion": "9",
                 "escudo": "https://statics-files.tycsports.com/escudos/7948.png?v=6",
                 "equipo": "Sp. Ameliano",
                 "puntos": "22",
@@ -1428,43 +1441,30 @@
                 "dg": -11
             },
             {
-                "posicion": "9",
-                "escudo": "https://statics-files.tycsports.com/escudos/213.png?v=6",
-                "equipo": "Sportivo Luqueño",
-                "puntos": "22",
-                "pj": "21",
-                "pg": "7",
-                "pe": "1",
-                "pp": "13",
-                "gf": 26,
-                "gc": 36,
-                "dg": -10
-            },
-            {
                 "posicion": "10",
                 "escudo": "https://statics-files.tycsports.com/escudos/7699.png?v=6",
                 "equipo": "D. Recoleta",
                 "puntos": "20",
-                "pj": "21",
+                "pj": "22",
                 "pg": "5",
                 "pe": "5",
-                "pp": "11",
-                "gf": 25,
-                "gc": 36,
-                "dg": -11
+                "pp": "12",
+                "gf": 26,
+                "gc": 39,
+                "dg": -13
             },
             {
                 "posicion": "11",
                 "escudo": "https://statics-files.tycsports.com/escudos/1029.png?v=6",
                 "equipo": "Rubio Ñu",
                 "puntos": "17",
-                "pj": "21",
+                "pj": "22",
                 "pg": "4",
                 "pe": "5",
-                "pp": "12",
-                "gf": 23,
-                "gc": 41,
-                "dg": -18
+                "pp": "13",
+                "gf": 25,
+                "gc": 44,
+                "dg": -19
             },
             {
                 "posicion": "12",
@@ -1482,15 +1482,21 @@
         ],
         "goleadores": [
             {
+                "nombre": "Pablo Vegetti",
+                "equipo": "Cerro Porteño",
+                "escudo": "https://statics-files.tycsports.com/escudos/77.png",
+                "goles": 10
+            },
+            {
                 "nombre": "Iván Valdez",
                 "equipo": "Nacional (P)",
                 "escudo": "https://statics-files.tycsports.com/escudos/214.png",
                 "goles": 9
             },
             {
-                "nombre": "Pablo Vegetti",
-                "equipo": "Cerro Porteño",
-                "escudo": "https://statics-files.tycsports.com/escudos/77.png",
+                "nombre": "Iván Maggi",
+                "equipo": "Sportivo Luqueño",
+                "escudo": "https://statics-files.tycsports.com/escudos/213.png",
                 "goles": 8
             },
             {
@@ -1518,15 +1524,15 @@
                 "goles": 7
             },
             {
-                "nombre": "Iván Maggi",
-                "equipo": "Sportivo Luqueño",
-                "escudo": "https://statics-files.tycsports.com/escudos/213.png",
-                "goles": 6
-            },
-            {
                 "nombre": "Luis Abreu",
                 "equipo": "Trinidense",
                 "escudo": "https://statics-files.tycsports.com/escudos/605.png",
+                "goles": 6
+            },
+            {
+                "nombre": "Jorge Morel",
+                "equipo": "Cerro Porteño",
+                "escudo": "https://statics-files.tycsports.com/escudos/77.png",
                 "goles": 6
             },
             {
@@ -1539,12 +1545,6 @@
                 "nombre": "Romeo Benítez",
                 "equipo": "Olimpia",
                 "escudo": "https://statics-files.tycsports.com/escudos/215.png",
-                "goles": 5
-            },
-            {
-                "nombre": "Estivel Moreira",
-                "equipo": "Sp. Ameliano",
-                "escudo": "https://statics-files.tycsports.com/escudos/7948.png",
                 "goles": 5
             }
         ]
