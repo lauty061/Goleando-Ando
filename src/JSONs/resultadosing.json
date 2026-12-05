@@ -1293,22 +1293,22 @@
             },
             {
                 "fecha_torneo": "Fecha 13",
-                "fecha": "03/12/2026 17:00 HS",
+                "fecha": "03/12/2026 17:00 HS Finalizado",
                 "local": "TOT",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/574.png?v=6",
                 "visitante": "FUL",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/565.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 14",
-                "fecha": "05/12/2026 09:30 HS",
+                "fecha": "05/12/2026 09:30 HS Segundo Tiempo",
                 "local": "CHE",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/563.png?v=6",
                 "visitante": "LIV",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/566.png?v=6"
             },
             {
@@ -3896,6 +3896,19 @@
             },
             {
                 "posicion": "8",
+                "escudo": "https://statics-files.tycsports.com/escudos/574.png?v=6",
+                "equipo": "Tottenham",
+                "puntos": "19",
+                "pj": "13",
+                "pg": "5",
+                "pe": "4",
+                "pp": "4",
+                "gf": 15,
+                "gc": 12,
+                "dg": 3
+            },
+            {
+                "posicion": "9",
                 "escudo": "https://statics-files.tycsports.com/escudos/563.png?v=6",
                 "equipo": "Chelsea",
                 "puntos": "19",
@@ -3908,7 +3921,7 @@
                 "dg": 0
             },
             {
-                "posicion": "9",
+                "posicion": "10",
                 "escudo": "https://statics-files.tycsports.com/escudos/570.png?v=6",
                 "equipo": "Newcastle United",
                 "puntos": "19",
@@ -3921,7 +3934,7 @@
                 "dg": -1
             },
             {
-                "posicion": "10",
+                "posicion": "11",
                 "escudo": "https://statics-files.tycsports.com/escudos/1261.png?v=6",
                 "equipo": "Hull City",
                 "puntos": "18",
@@ -3931,19 +3944,6 @@
                 "pp": "3",
                 "gf": 17,
                 "gc": 14,
-                "dg": 3
-            },
-            {
-                "posicion": "11",
-                "escudo": "https://statics-files.tycsports.com/escudos/574.png?v=6",
-                "equipo": "Tottenham",
-                "puntos": "18",
-                "pj": "12",
-                "pg": "5",
-                "pe": "3",
-                "pp": "4",
-                "gf": 14,
-                "gc": 11,
                 "dg": 3
             },
             {
@@ -4000,6 +4000,19 @@
             },
             {
                 "posicion": "16",
+                "escudo": "https://statics-files.tycsports.com/escudos/565.png?v=6",
+                "equipo": "Fulham",
+                "puntos": "12",
+                "pj": "13",
+                "pg": "2",
+                "pe": "6",
+                "pp": "5",
+                "gf": 13,
+                "gc": 16,
+                "dg": -3
+            },
+            {
+                "posicion": "17",
                 "escudo": "https://statics-files.tycsports.com/escudos/2252.png?v=6",
                 "equipo": "Ipswich Town",
                 "puntos": "12",
@@ -4010,19 +4023,6 @@
                 "gf": 17,
                 "gc": 26,
                 "dg": -9
-            },
-            {
-                "posicion": "17",
-                "escudo": "https://statics-files.tycsports.com/escudos/565.png?v=6",
-                "equipo": "Fulham",
-                "puntos": "11",
-                "pj": "12",
-                "pg": "2",
-                "pe": "5",
-                "pp": "5",
-                "gf": 12,
-                "gc": 15,
-                "dg": -3
             },
             {
                 "posicion": "18",

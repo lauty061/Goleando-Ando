@@ -1403,22 +1403,22 @@
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "04/12/2026 17:00 HS",
+                "fecha": "04/12/2026 17:00 HS Finalizado",
                 "local": "ALV",
-                "goles_local": "-",
+                "goles_local": "2",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/160.png?v=6",
                 "visitante": "ESP",
-                "goles_visita": "-",
+                "goles_visita": "2",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/34.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "05/12/2026 10:00 HS",
+                "fecha": "05/12/2026 10:00 HS Primer Tiempo",
                 "local": "RAC",
-                "goles_local": "-",
+                "goles_local": "0",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/38.png?v=6",
                 "visitante": "DEP",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/33.png?v=6"
             },
             {
@@ -3883,6 +3883,19 @@
             },
             {
                 "posicion": "7",
+                "escudo": "https://statics-files.tycsports.com/escudos/160.png?v=6",
+                "equipo": "Alavés",
+                "puntos": "20",
+                "pj": "15",
+                "pg": "5",
+                "pe": "5",
+                "pp": "5",
+                "gf": 22,
+                "gc": 21,
+                "dg": 1
+            },
+            {
+                "posicion": "8",
                 "escudo": "https://statics-files.tycsports.com/escudos/38.png?v=6",
                 "equipo": "Racing Santander",
                 "puntos": "20",
@@ -3895,7 +3908,7 @@
                 "dg": -10
             },
             {
-                "posicion": "8",
+                "posicion": "9",
                 "escudo": "https://statics-files.tycsports.com/escudos/30.png?v=6",
                 "equipo": "Athletic Bilbao",
                 "puntos": "19",
@@ -3906,19 +3919,6 @@
                 "gf": 19,
                 "gc": 15,
                 "dg": 4
-            },
-            {
-                "posicion": "9",
-                "escudo": "https://statics-files.tycsports.com/escudos/160.png?v=6",
-                "equipo": "Alavés",
-                "puntos": "19",
-                "pj": "14",
-                "pg": "5",
-                "pe": "4",
-                "pp": "5",
-                "gf": 20,
-                "gc": 19,
-                "dg": 1
             },
             {
                 "posicion": "10",
@@ -3937,13 +3937,13 @@
                 "posicion": "11",
                 "escudo": "https://statics-files.tycsports.com/escudos/34.png?v=6",
                 "equipo": "Espanyol",
-                "puntos": "16",
-                "pj": "14",
+                "puntos": "17",
+                "pj": "15",
                 "pg": "4",
-                "pe": "4",
+                "pe": "5",
                 "pp": "6",
-                "gf": 14,
-                "gc": 14,
+                "gf": 16,
+                "gc": 16,
                 "dg": 0
             },
             {
@@ -4096,6 +4096,12 @@
                 "goles": 9
             },
             {
+                "nombre": "Roberto Fernández",
+                "equipo": "Espanyol",
+                "escudo": "https://statics-files.tycsports.com/escudos/34.png",
+                "goles": 8
+            },
+            {
                 "nombre": "Fermín López",
                 "equipo": "Barcelona",
                 "escudo": "https://statics-files.tycsports.com/escudos/31.png",
@@ -4114,21 +4120,15 @@
                 "goles": 7
             },
             {
-                "nombre": "Roberto Fernández",
-                "equipo": "Espanyol",
-                "escudo": "https://statics-files.tycsports.com/escudos/34.png",
+                "nombre": "Lucas Boyé",
+                "equipo": "Alavés",
+                "escudo": "https://statics-files.tycsports.com/escudos/160.png",
                 "goles": 7
             },
             {
                 "nombre": "Baena Rodríguez, A.",
                 "equipo": "Atlético de Madrid",
                 "escudo": "https://statics-files.tycsports.com/escudos/29.png",
-                "goles": 6
-            },
-            {
-                "nombre": "Pierre Aubameyang",
-                "equipo": "Deportivo",
-                "escudo": "https://statics-files.tycsports.com/escudos/33.png",
                 "goles": 6
             }
         ]
