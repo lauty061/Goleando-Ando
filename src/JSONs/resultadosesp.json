@@ -1413,42 +1413,42 @@
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "05/12/2026 10:00 HS Primer Tiempo",
+                "fecha": "05/12/2026 10:00 HS Finalizado",
                 "local": "RAC",
-                "goles_local": "0",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/38.png?v=6",
                 "visitante": "DEP",
-                "goles_visita": "0",
+                "goles_visita": "2",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/33.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "05/12/2026 12:15 HS",
+                "fecha": "05/12/2026 12:15 HS Finalizado",
                 "local": "RAY",
-                "goles_local": "-",
+                "goles_local": "2",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/3310.png?v=6",
                 "visitante": "LEV",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/35.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "05/12/2026 14:30 HS",
+                "fecha": "05/12/2026 14:30 HS Finalizado",
                 "local": "VIL",
-                "goles_local": "-",
+                "goles_local": "3",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/43.png?v=6",
                 "visitante": "RSO",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/40.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "05/12/2026 17:00 HS",
+                "fecha": "05/12/2026 17:00 HS Finalizado",
                 "local": "BAR",
-                "goles_local": "-",
+                "goles_local": "4",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/31.png?v=6",
                 "visitante": "CEL",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/162.png?v=6"
             },
             {
@@ -3807,14 +3807,14 @@
                 "posicion": "1",
                 "escudo": "https://statics-files.tycsports.com/escudos/31.png?v=6",
                 "equipo": "Barcelona",
-                "puntos": "42",
-                "pj": "15",
-                "pg": "14",
+                "puntos": "45",
+                "pj": "16",
+                "pg": "15",
                 "pe": "0",
                 "pp": "1",
-                "gf": 58,
-                "gc": 17,
-                "dg": 41
+                "gf": 62,
+                "gc": 18,
+                "dg": 44
             },
             {
                 "posicion": "2",
@@ -3873,16 +3873,29 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/40.png?v=6",
                 "equipo": "Real Sociedad",
                 "puntos": "22",
-                "pj": "15",
+                "pj": "16",
                 "pg": "7",
                 "pe": "1",
-                "pp": "7",
-                "gf": 25,
-                "gc": 31,
-                "dg": -6
+                "pp": "8",
+                "gf": 26,
+                "gc": 34,
+                "dg": -8
             },
             {
                 "posicion": "7",
+                "escudo": "https://statics-files.tycsports.com/escudos/43.png?v=6",
+                "equipo": "Villarreal",
+                "puntos": "21",
+                "pj": "15",
+                "pg": "6",
+                "pe": "3",
+                "pp": "6",
+                "gf": 24,
+                "gc": 20,
+                "dg": 4
+            },
+            {
+                "posicion": "8",
                 "escudo": "https://statics-files.tycsports.com/escudos/160.png?v=6",
                 "equipo": "Alavés",
                 "puntos": "20",
@@ -3895,20 +3908,20 @@
                 "dg": 1
             },
             {
-                "posicion": "8",
+                "posicion": "9",
                 "escudo": "https://statics-files.tycsports.com/escudos/38.png?v=6",
                 "equipo": "Racing Santander",
                 "puntos": "20",
-                "pj": "14",
+                "pj": "15",
                 "pg": "6",
                 "pe": "2",
-                "pp": "6",
-                "gf": 23,
-                "gc": 33,
-                "dg": -10
+                "pp": "7",
+                "gf": 24,
+                "gc": 35,
+                "dg": -11
             },
             {
-                "posicion": "9",
+                "posicion": "10",
                 "escudo": "https://statics-files.tycsports.com/escudos/30.png?v=6",
                 "equipo": "Athletic Bilbao",
                 "puntos": "19",
@@ -3921,20 +3934,33 @@
                 "dg": 4
             },
             {
-                "posicion": "10",
-                "escudo": "https://statics-files.tycsports.com/escudos/43.png?v=6",
-                "equipo": "Villarreal",
+                "posicion": "11",
+                "escudo": "https://statics-files.tycsports.com/escudos/33.png?v=6",
+                "equipo": "Deportivo",
+                "puntos": "18",
+                "pj": "15",
+                "pg": "4",
+                "pe": "6",
+                "pp": "5",
+                "gf": 19,
+                "gc": 23,
+                "dg": -4
+            },
+            {
+                "posicion": "12",
+                "escudo": "https://statics-files.tycsports.com/escudos/3310.png?v=6",
+                "equipo": "Rayo Vallecano",
                 "puntos": "18",
                 "pj": "14",
                 "pg": "5",
                 "pe": "3",
                 "pp": "6",
-                "gf": 21,
-                "gc": 19,
-                "dg": 2
+                "gf": 18,
+                "gc": 23,
+                "dg": -5
             },
             {
-                "posicion": "11",
+                "posicion": "13",
                 "escudo": "https://statics-files.tycsports.com/escudos/34.png?v=6",
                 "equipo": "Espanyol",
                 "puntos": "17",
@@ -3947,7 +3973,7 @@
                 "dg": 0
             },
             {
-                "posicion": "12",
+                "posicion": "14",
                 "escudo": "https://statics-files.tycsports.com/escudos/37.png?v=6",
                 "equipo": "Osasuna",
                 "puntos": "16",
@@ -3960,43 +3986,17 @@
                 "dg": -10
             },
             {
-                "posicion": "13",
-                "escudo": "https://statics-files.tycsports.com/escudos/33.png?v=6",
-                "equipo": "Deportivo",
-                "puntos": "15",
-                "pj": "14",
-                "pg": "3",
-                "pe": "6",
-                "pp": "5",
-                "gf": 17,
-                "gc": 22,
-                "dg": -5
-            },
-            {
-                "posicion": "14",
-                "escudo": "https://statics-files.tycsports.com/escudos/3310.png?v=6",
-                "equipo": "Rayo Vallecano",
-                "puntos": "15",
-                "pj": "13",
-                "pg": "4",
-                "pe": "3",
-                "pp": "6",
-                "gf": 16,
-                "gc": 22,
-                "dg": -6
-            },
-            {
                 "posicion": "15",
                 "escudo": "https://statics-files.tycsports.com/escudos/162.png?v=6",
                 "equipo": "Celta",
                 "puntos": "13",
-                "pj": "14",
+                "pj": "15",
                 "pg": "2",
                 "pe": "7",
-                "pp": "5",
-                "gf": 12,
-                "gc": 14,
-                "dg": -2
+                "pp": "6",
+                "gf": 13,
+                "gc": 18,
+                "dg": -5
             },
             {
                 "posicion": "16",
@@ -4029,13 +4029,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/35.png?v=6",
                 "equipo": "Levante",
                 "puntos": "12",
-                "pj": "14",
+                "pj": "15",
                 "pg": "2",
                 "pe": "6",
-                "pp": "6",
-                "gf": 18,
-                "gc": 25,
-                "dg": -7
+                "pp": "7",
+                "gf": 19,
+                "gc": 27,
+                "dg": -8
             },
             {
                 "posicion": "19",
@@ -4069,7 +4069,7 @@
                 "nombre": "Raphinha",
                 "equipo": "Barcelona",
                 "escudo": "https://statics-files.tycsports.com/escudos/31.png",
-                "goles": 19
+                "goles": 21
             },
             {
                 "nombre": "Kylian Mbappé",
@@ -4108,6 +4108,12 @@
                 "goles": 8
             },
             {
+                "nombre": "Pierre Aubameyang",
+                "equipo": "Deportivo",
+                "escudo": "https://statics-files.tycsports.com/escudos/33.png",
+                "goles": 7
+            },
+            {
                 "nombre": "Sergio Camello",
                 "equipo": "Rayo Vallecano",
                 "escudo": "https://statics-files.tycsports.com/escudos/3310.png",
@@ -4124,12 +4130,6 @@
                 "equipo": "Alavés",
                 "escudo": "https://statics-files.tycsports.com/escudos/160.png",
                 "goles": 7
-            },
-            {
-                "nombre": "Baena Rodríguez, A.",
-                "equipo": "Atlético de Madrid",
-                "escudo": "https://statics-files.tycsports.com/escudos/29.png",
-                "goles": 6
             }
         ]
     }
