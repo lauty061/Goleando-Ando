@@ -2523,33 +2523,33 @@
             },
             {
                 "fecha_torneo": "Fecha 16",
-                "fecha": "06/12/2026 19:00 HS",
+                "fecha": "06/12/2026 19:00 HS Finalizado",
                 "local": "RIV",
-                "goles_local": "-",
+                "goles_local": "6",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/17.png?v=6",
                 "visitante": "IND",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/10.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 16",
-                "fecha": "06/12/2026 22:00 HS",
+                "fecha": "06/12/2026 22:00 HS Finalizado",
                 "local": "ROS",
-                "goles_local": "-",
+                "goles_local": "2",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/18.png?v=6",
                 "visitante": "BOC",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/5.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 16",
                 "fecha": "12/12/2026  HS",
-                "local": "",
+                "local": "RIV",
                 "goles_local": "-",
-                "escudo_local": "https://statics-files.tycsports.com/escudos/0.png?v=6",
-                "visitante": "",
+                "escudo_local": "https://statics-files.tycsports.com/escudos/17.png?v=6",
+                "visitante": "ROS",
                 "goles_visita": "-",
-                "escudo_visita": "https://statics-files.tycsports.com/escudos/0.png?v=6"
+                "escudo_visita": "https://statics-files.tycsports.com/escudos/18.png?v=6"
             }
         ],
         "tabla_posiciones": [
@@ -2988,6 +2988,12 @@
                 "goles": 10
             },
             {
+                "nombre": "Ángel Correa",
+                "equipo": "River Plate",
+                "escudo": "https://statics-files.tycsports.com/escudos/17.png",
+                "goles": 9
+            },
+            {
                 "nombre": "Cristian Tarragona",
                 "equipo": "Unión",
                 "escudo": "https://statics-files.tycsports.com/escudos/137.png",
@@ -3018,6 +3024,12 @@
                 "goles": 7
             },
             {
+                "nombre": "Ángel Di María",
+                "equipo": "Rosario Central",
+                "escudo": "https://statics-files.tycsports.com/escudos/18.png",
+                "goles": 7
+            },
+            {
                 "nombre": "José Florentín",
                 "equipo": "Independiente Riv. (M)",
                 "escudo": "https://statics-files.tycsports.com/escudos/664.png",
@@ -3027,18 +3039,6 @@
                 "nombre": "Gastón Ávila",
                 "equipo": "Rosario Central",
                 "escudo": "https://statics-files.tycsports.com/escudos/18.png",
-                "goles": 6
-            },
-            {
-                "nombre": "Miguel Ángel Merentiel",
-                "equipo": "Boca Juniors",
-                "escudo": "https://statics-files.tycsports.com/escudos/5.png",
-                "goles": 6
-            },
-            {
-                "nombre": "Agustín Auzmendi",
-                "equipo": "Gimnasia",
-                "escudo": "https://statics-files.tycsports.com/escudos/8.png",
                 "goles": 6
             }
         ]

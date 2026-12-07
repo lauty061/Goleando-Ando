@@ -2363,12 +2363,12 @@
             },
             {
                 "fecha_torneo": "Fecha 30",
-                "fecha": "06/12/2026 12:00 HS",
+                "fecha": "06/12/2026 12:00 HS Finalizado",
                 "local": "UDC",
-                "goles_local": "-",
+                "goles_local": "0",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/156.png?v=6",
                 "visitante": "UCA",
-                "goles_visita": "-",
+                "goles_visita": "3",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/120.png?v=6"
             },
             {
@@ -2433,14 +2433,14 @@
                 "posicion": "3",
                 "escudo": "https://statics-files.tycsports.com/escudos/120.png?v=6",
                 "equipo": "U. Católica",
-                "puntos": "52",
-                "pj": "29",
-                "pg": "16",
+                "puntos": "55",
+                "pj": "30",
+                "pg": "17",
                 "pe": "4",
                 "pp": "9",
-                "gf": 58,
+                "gf": 61,
                 "gc": 41,
-                "dg": 17
+                "dg": 20
             },
             {
                 "posicion": "4",
@@ -2603,13 +2603,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/156.png?v=6",
                 "equipo": "U. Concepción",
                 "puntos": "26",
-                "pj": "29",
+                "pj": "30",
                 "pg": "7",
                 "pe": "5",
-                "pp": "17",
+                "pp": "18",
                 "gf": 25,
-                "gc": 54,
-                "dg": -29
+                "gc": 57,
+                "dg": -32
             }
         ],
         "goleadores": [
@@ -2662,6 +2662,12 @@
                 "goles": 10
             },
             {
+                "nombre": "Justo Giani",
+                "equipo": "U. Católica",
+                "escudo": "https://statics-files.tycsports.com/escudos/120.png",
+                "goles": 9
+            },
+            {
                 "nombre": "Nicolás Montiel",
                 "equipo": "Everton",
                 "escudo": "https://statics-files.tycsports.com/escudos/148.png",
@@ -2671,12 +2677,6 @@
                 "nombre": "Gonzalo Sosa",
                 "equipo": "Deportes Limache",
                 "escudo": "https://statics-files.tycsports.com/escudos/7596.png",
-                "goles": 9
-            },
-            {
-                "nombre": "Steffan Pino",
-                "equipo": "Cobresal",
-                "escudo": "https://statics-files.tycsports.com/escudos/144.png",
                 "goles": 9
             }
         ]
