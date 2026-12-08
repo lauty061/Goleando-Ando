@@ -1383,22 +1383,22 @@
             },
             {
                 "fecha_torneo": "Fecha 14",
-                "fecha": "07/12/2026 14:30 HS",
+                "fecha": "07/12/2026 14:30 HS Finalizado",
                 "local": "VEN",
-                "goles_local": "-",
+                "goles_local": "2",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/7232.png?v=6",
                 "visitante": "SAS",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/2192.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 14",
-                "fecha": "07/12/2026 16:45 HS",
+                "fecha": "07/12/2026 16:45 HS Finalizado",
                 "local": "FIO",
-                "goles_local": "-",
+                "goles_local": "3",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/50.png?v=6",
                 "visitante": "CAG",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/49.png?v=6"
             },
             {
@@ -3951,13 +3951,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/49.png?v=6",
                 "equipo": "Cagliari",
                 "puntos": "16",
-                "pj": "13",
+                "pj": "14",
                 "pg": "5",
                 "pe": "1",
-                "pp": "7",
-                "gf": 10,
-                "gc": 18,
-                "dg": -8
+                "pp": "8",
+                "gf": 11,
+                "gc": 21,
+                "dg": -10
             },
             {
                 "posicion": "13",
@@ -4002,30 +4002,43 @@
                 "posicion": "16",
                 "escudo": "https://statics-files.tycsports.com/escudos/50.png?v=6",
                 "equipo": "Fiorentina",
-                "puntos": "9",
-                "pj": "13",
-                "pg": "2",
+                "puntos": "12",
+                "pj": "14",
+                "pg": "3",
                 "pe": "3",
                 "pp": "8",
-                "gf": 17,
-                "gc": 29,
-                "dg": -12
+                "gf": 20,
+                "gc": 30,
+                "dg": -10
             },
             {
                 "posicion": "17",
-                "escudo": "https://statics-files.tycsports.com/escudos/2192.png?v=6",
-                "equipo": "Sassuolo",
-                "puntos": "9",
-                "pj": "13",
-                "pg": "2",
-                "pe": "3",
-                "pp": "8",
-                "gf": 16,
-                "gc": 31,
-                "dg": -15
+                "escudo": "https://statics-files.tycsports.com/escudos/7232.png?v=6",
+                "equipo": "Venezia",
+                "puntos": "10",
+                "pj": "14",
+                "pg": "3",
+                "pe": "1",
+                "pp": "10",
+                "gf": 10,
+                "gc": 26,
+                "dg": -16
             },
             {
                 "posicion": "18",
+                "escudo": "https://statics-files.tycsports.com/escudos/2192.png?v=6",
+                "equipo": "Sassuolo",
+                "puntos": "9",
+                "pj": "14",
+                "pg": "2",
+                "pe": "3",
+                "pp": "9",
+                "gf": 17,
+                "gc": 33,
+                "dg": -16
+            },
+            {
+                "posicion": "19",
                 "escudo": "https://statics-files.tycsports.com/escudos/64.png?v=6",
                 "equipo": "Udinese",
                 "puntos": "9",
@@ -4038,7 +4051,7 @@
                 "dg": -16
             },
             {
-                "posicion": "19",
+                "posicion": "20",
                 "escudo": "https://statics-files.tycsports.com/escudos/59.png?v=6",
                 "equipo": "Parma",
                 "puntos": "8",
@@ -4049,19 +4062,6 @@
                 "gf": 10,
                 "gc": 26,
                 "dg": -16
-            },
-            {
-                "posicion": "20",
-                "escudo": "https://statics-files.tycsports.com/escudos/7232.png?v=6",
-                "equipo": "Venezia",
-                "puntos": "7",
-                "pj": "13",
-                "pg": "2",
-                "pe": "1",
-                "pp": "10",
-                "gf": 8,
-                "gc": 25,
-                "dg": -17
             }
         ],
         "goleadores": [
@@ -4114,6 +4114,12 @@
                 "goles": 6
             },
             {
+                "nombre": "Mateo Pellegrino",
+                "equipo": "Fiorentina",
+                "escudo": "https://statics-files.tycsports.com/escudos/50.png",
+                "goles": 6
+            },
+            {
                 "nombre": "Alphadjo Cissè",
                 "equipo": "Milan",
                 "escudo": "https://statics-files.tycsports.com/escudos/57.png",
@@ -4123,12 +4129,6 @@
                 "nombre": "Milutin Osmajic",
                 "equipo": "Genoa",
                 "escudo": "https://statics-files.tycsports.com/escudos/725.png",
-                "goles": 6
-            },
-            {
-                "nombre": "Adrien Rabiot",
-                "equipo": "Milan",
-                "escudo": "https://statics-files.tycsports.com/escudos/57.png",
                 "goles": 6
             }
         ]
