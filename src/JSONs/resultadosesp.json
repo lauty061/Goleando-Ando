@@ -793,12 +793,12 @@
             },
             {
                 "fecha_torneo": "Fecha 8",
-                "fecha": "09/12/2026 16:00 HS Suspendido",
+                "fecha": "09/12/2026 16:00 HS Finalizado",
                 "local": "RAY",
                 "goles_local": "0",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/3310.png?v=6",
                 "visitante": "ATH",
-                "goles_visita": "0",
+                "goles_visita": "5",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/30.png?v=6"
             },
             {
@@ -3870,6 +3870,19 @@
             },
             {
                 "posicion": "6",
+                "escudo": "https://statics-files.tycsports.com/escudos/30.png?v=6",
+                "equipo": "Athletic Bilbao",
+                "puntos": "23",
+                "pj": "15",
+                "pg": "6",
+                "pe": "5",
+                "pp": "4",
+                "gf": 25,
+                "gc": 16,
+                "dg": 9
+            },
+            {
+                "posicion": "7",
                 "escudo": "https://statics-files.tycsports.com/escudos/40.png?v=6",
                 "equipo": "Real Sociedad",
                 "puntos": "22",
@@ -3882,7 +3895,7 @@
                 "dg": -8
             },
             {
-                "posicion": "7",
+                "posicion": "8",
                 "escudo": "https://statics-files.tycsports.com/escudos/43.png?v=6",
                 "equipo": "Villarreal",
                 "puntos": "21",
@@ -3892,19 +3905,6 @@
                 "pp": "6",
                 "gf": 24,
                 "gc": 20,
-                "dg": 4
-            },
-            {
-                "posicion": "8",
-                "escudo": "https://statics-files.tycsports.com/escudos/30.png?v=6",
-                "equipo": "Athletic Bilbao",
-                "puntos": "20",
-                "pj": "14",
-                "pg": "5",
-                "pe": "5",
-                "pp": "4",
-                "gf": 20,
-                "gc": 16,
                 "dg": 4
             },
             {
@@ -3964,13 +3964,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/3310.png?v=6",
                 "equipo": "Rayo Vallecano",
                 "puntos": "18",
-                "pj": "14",
+                "pj": "15",
                 "pg": "5",
                 "pe": "3",
-                "pp": "6",
+                "pp": "7",
                 "gf": 18,
-                "gc": 23,
-                "dg": -5
+                "gc": 28,
+                "dg": -10
             },
             {
                 "posicion": "14",

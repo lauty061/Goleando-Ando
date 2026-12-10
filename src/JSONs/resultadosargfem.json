@@ -713,12 +713,12 @@
             },
             {
                 "fecha_torneo": "Fecha 9",
-                "fecha": "19/09/2026 HS Postergado",
+                "fecha": "09/12/2026 17:00 HS Finalizado",
                 "local": "SAN",
-                "goles_local": "-",
+                "goles_local": "6",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/6144.png?v=6",
                 "visitante": "RIV",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/6141.png?v=6"
             },
             {
@@ -1163,7 +1163,17 @@
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "12/12/2026 HS",
+                "fecha": "09/12/2026 17:00 HS Finalizado",
+                "local": "RAC",
+                "goles_local": "1",
+                "escudo_local": "https://statics-files.tycsports.com/escudos/8139.png?v=6",
+                "visitante": "SLU",
+                "goles_visita": "2",
+                "escudo_visita": "https://statics-files.tycsports.com/escudos/11274.png?v=6"
+            },
+            {
+                "fecha_torneo": "Fecha 15",
+                "fecha": "11/12/2026 19:00 HS",
                 "local": "TAL",
                 "goles_local": "-",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/11974.png?v=6",
@@ -1173,33 +1183,23 @@
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "12/12/2026 HS",
-                "local": "SAN",
-                "goles_local": "-",
-                "escudo_local": "https://statics-files.tycsports.com/escudos/6144.png?v=6",
-                "visitante": "LAN",
-                "goles_visita": "-",
-                "escudo_visita": "https://statics-files.tycsports.com/escudos/8138.png?v=6"
-            },
-            {
-                "fecha_torneo": "Fecha 15",
-                "fecha": "12/12/2026 HS",
-                "local": "RAC",
-                "goles_local": "-",
-                "escudo_local": "https://statics-files.tycsports.com/escudos/8139.png?v=6",
-                "visitante": "SLU",
-                "goles_visita": "-",
-                "escudo_visita": "https://statics-files.tycsports.com/escudos/11274.png?v=6"
-            },
-            {
-                "fecha_torneo": "Fecha 15",
-                "fecha": "12/12/2026 HS",
+                "fecha": "13/12/2026 09:00 HS",
                 "local": "RIV",
                 "goles_local": "-",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/6141.png?v=6",
                 "visitante": "BEL",
                 "goles_visita": "-",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/10937.png?v=6"
+            },
+            {
+                "fecha_torneo": "Fecha 15",
+                "fecha": "13/12/2026 17:00 HS",
+                "local": "SAN",
+                "goles_local": "-",
+                "escudo_local": "https://statics-files.tycsports.com/escudos/6144.png?v=6",
+                "visitante": "LAN",
+                "goles_visita": "-",
+                "escudo_visita": "https://statics-files.tycsports.com/escudos/8138.png?v=6"
             },
             {
                 "fecha_torneo": "Final",
@@ -1256,40 +1256,40 @@
                 "posicion": "4",
                 "escudo": "https://statics-files.tycsports.com/escudos/6144.png?v=6",
                 "equipo": "San Lorenzo",
-                "puntos": "25",
-                "pj": "13",
-                "pg": "7",
+                "puntos": "28",
+                "pj": "14",
+                "pg": "8",
                 "pe": "4",
                 "pp": "2",
-                "gf": 25,
+                "gf": 31,
                 "gc": 14,
-                "dg": 11
+                "dg": 17
             },
             {
                 "posicion": "5",
-                "escudo": "https://statics-files.tycsports.com/escudos/8139.png?v=6",
-                "equipo": "Racing",
-                "puntos": "24",
-                "pj": "14",
-                "pg": "7",
-                "pe": "3",
-                "pp": "4",
-                "gf": 31,
-                "gc": 16,
-                "dg": 15
+                "escudo": "https://statics-files.tycsports.com/escudos/11274.png?v=6",
+                "equipo": "San Luis FC",
+                "puntos": "27",
+                "pj": "15",
+                "pg": "9",
+                "pe": "0",
+                "pp": "6",
+                "gf": 23,
+                "gc": 20,
+                "dg": 3
             },
             {
                 "posicion": "6",
-                "escudo": "https://statics-files.tycsports.com/escudos/11274.png?v=6",
-                "equipo": "San Luis FC",
+                "escudo": "https://statics-files.tycsports.com/escudos/8139.png?v=6",
+                "equipo": "Racing",
                 "puntos": "24",
-                "pj": "14",
-                "pg": "8",
-                "pe": "0",
-                "pp": "6",
-                "gf": 21,
-                "gc": 19,
-                "dg": 2
+                "pj": "15",
+                "pg": "7",
+                "pe": "3",
+                "pp": "5",
+                "gf": 32,
+                "gc": 18,
+                "dg": 14
             },
             {
                 "posicion": "7",
@@ -1335,13 +1335,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/6141.png?v=6",
                 "equipo": "River Plate",
                 "puntos": "20",
-                "pj": "13",
+                "pj": "14",
                 "pg": "6",
                 "pe": "2",
-                "pp": "5",
+                "pp": "6",
                 "gf": 19,
-                "gc": 16,
-                "dg": 3
+                "gc": 22,
+                "dg": -3
             },
             {
                 "posicion": "11",
@@ -1427,6 +1427,12 @@
                 "nombre": "Victoria Vázquez",
                 "equipo": "San Luis FC",
                 "escudo": "https://statics-files.tycsports.com/escudos/11274.png",
+                "goles": 13
+            },
+            {
+                "nombre": "Luciana Zacmon",
+                "equipo": "San Lorenzo",
+                "escudo": "https://statics-files.tycsports.com/escudos/6144.png",
                 "goles": 11
             },
             {
@@ -1451,12 +1457,6 @@
                 "nombre": "Marleidy Cossio",
                 "equipo": "Racing",
                 "escudo": "https://statics-files.tycsports.com/escudos/8139.png",
-                "goles": 8
-            },
-            {
-                "nombre": "Luciana Zacmon",
-                "equipo": "San Lorenzo",
-                "escudo": "https://statics-files.tycsports.com/escudos/6144.png",
                 "goles": 8
             },
             {
