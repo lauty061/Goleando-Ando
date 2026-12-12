@@ -3073,33 +3073,33 @@
             },
             {
                 "fecha_torneo": "Semifinal 1",
-                "fecha": "04/12/2026 22:30 HS",
+                "fecha": "04/12/2026 22:30 HS Finalizado",
                 "local": "UNI",
-                "goles_local": "-",
+                "goles_local": "3",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/121.png?v=6",
                 "visitante": "DSH",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/1659.png?v=6"
             },
             {
                 "fecha_torneo": "Final",
-                "fecha": "09/12/2026 HS",
-                "local": "",
-                "goles_local": "-",
-                "escudo_local": "https://statics-files.tycsports.com/escudos/.png?v=6",
+                "fecha": "08/12/2026 20:00 HS Finalizado",
+                "local": "UNI",
+                "goles_local": "0",
+                "escudo_local": "https://statics-files.tycsports.com/escudos/121.png?v=6",
                 "visitante": "ALI",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/84.png?v=6"
             },
             {
                 "fecha_torneo": "Final",
-                "fecha": "12/12/2026 HS",
+                "fecha": "13/12/2026 19:00 HS",
                 "local": "ALI",
                 "goles_local": "-",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/84.png?v=6",
-                "visitante": "",
+                "visitante": "UNI",
                 "goles_visita": "-",
-                "escudo_visita": "https://statics-files.tycsports.com/escudos/.png?v=6"
+                "escudo_visita": "https://statics-files.tycsports.com/escudos/121.png?v=6"
             }
         ],
         "tabla_posiciones": [
@@ -3346,6 +3346,12 @@
                 "goles": 23
             },
             {
+                "nombre": "Alex Valera",
+                "equipo": "Universitario",
+                "escudo": "https://statics-files.tycsports.com/escudos/121.png",
+                "goles": 20
+            },
+            {
                 "nombre": "Facundo Callejo",
                 "equipo": "Cusco FC",
                 "escudo": "https://statics-files.tycsports.com/escudos/3685.png",
@@ -3355,12 +3361,6 @@
                 "nombre": "Carlos Garcés",
                 "equipo": "Cienciano",
                 "escudo": "https://statics-files.tycsports.com/escudos/94.png",
-                "goles": 18
-            },
-            {
-                "nombre": "Alex Valera",
-                "equipo": "Universitario",
-                "escudo": "https://statics-files.tycsports.com/escudos/121.png",
                 "goles": 18
             },
             {
@@ -3382,15 +3382,15 @@
                 "goles": 14
             },
             {
+                "nombre": "Javier Sanguinetti",
+                "equipo": "Sport Huancayo",
+                "escudo": "https://statics-files.tycsports.com/escudos/1659.png",
+                "goles": 13
+            },
+            {
                 "nombre": "Luis Iberico",
                 "equipo": "Sporting Cristal",
                 "escudo": "https://statics-files.tycsports.com/escudos/92.png",
-                "goles": 12
-            },
-            {
-                "nombre": "Alejandro Hohberg",
-                "equipo": "Cienciano",
-                "escudo": "https://statics-files.tycsports.com/escudos/94.png",
                 "goles": 12
             }
         ]
