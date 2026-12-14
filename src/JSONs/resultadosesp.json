@@ -1573,9 +1573,9 @@
             },
             {
                 "fecha_torneo": "Fecha 16",
-                "fecha": "13/12/2026 14:30 HS Primer Tiempo",
+                "fecha": "13/12/2026 14:30 HS Finalizado",
                 "local": "RSO",
-                "goles_local": "0",
+                "goles_local": "2",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/40.png?v=6",
                 "visitante": "GET",
                 "goles_visita": "0",
@@ -1583,12 +1583,12 @@
             },
             {
                 "fecha_torneo": "Fecha 16",
-                "fecha": "13/12/2026 17:00 HS",
+                "fecha": "13/12/2026 17:00 HS Finalizado",
                 "local": "RMA",
-                "goles_local": "-",
+                "goles_local": "5",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/39.png?v=6",
                 "visitante": "OSA",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/37.png?v=6"
             },
             {
@@ -3820,14 +3820,14 @@
                 "posicion": "2",
                 "escudo": "https://statics-files.tycsports.com/escudos/39.png?v=6",
                 "equipo": "Real Madrid",
-                "puntos": "37",
-                "pj": "16",
-                "pg": "12",
+                "puntos": "40",
+                "pj": "17",
+                "pg": "13",
                 "pe": "1",
                 "pp": "3",
-                "gf": 39,
+                "gf": 44,
                 "gc": 14,
-                "dg": 25
+                "dg": 30
             },
             {
                 "posicion": "3",
@@ -3870,6 +3870,19 @@
             },
             {
                 "posicion": "6",
+                "escudo": "https://statics-files.tycsports.com/escudos/40.png?v=6",
+                "equipo": "Real Sociedad",
+                "puntos": "25",
+                "pj": "17",
+                "pg": "8",
+                "pe": "1",
+                "pp": "8",
+                "gf": 28,
+                "gc": 34,
+                "dg": -6
+            },
+            {
+                "posicion": "7",
                 "escudo": "https://statics-files.tycsports.com/escudos/30.png?v=6",
                 "equipo": "Athletic Bilbao",
                 "puntos": "24",
@@ -3882,7 +3895,7 @@
                 "dg": 9
             },
             {
-                "posicion": "7",
+                "posicion": "8",
                 "escudo": "https://statics-files.tycsports.com/escudos/43.png?v=6",
                 "equipo": "Villarreal",
                 "puntos": "24",
@@ -3893,19 +3906,6 @@
                 "gf": 26,
                 "gc": 20,
                 "dg": 6
-            },
-            {
-                "posicion": "8",
-                "escudo": "https://statics-files.tycsports.com/escudos/40.png?v=6",
-                "equipo": "Real Sociedad",
-                "puntos": "22",
-                "pj": "16",
-                "pg": "7",
-                "pe": "1",
-                "pp": "8",
-                "gf": 26,
-                "gc": 34,
-                "dg": -8
             },
             {
                 "posicion": "9",
@@ -3951,13 +3951,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/37.png?v=6",
                 "equipo": "Osasuna",
                 "puntos": "19",
-                "pj": "15",
+                "pj": "16",
                 "pg": "5",
                 "pe": "4",
-                "pp": "6",
+                "pp": "7",
                 "gf": 16,
-                "gc": 24,
-                "dg": -8
+                "gc": 29,
+                "dg": -13
             },
             {
                 "posicion": "13",
@@ -4029,13 +4029,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/24.png?v=6",
                 "equipo": "Getafe",
                 "puntos": "13",
-                "pj": "15",
+                "pj": "16",
                 "pg": "3",
                 "pe": "4",
-                "pp": "8",
+                "pp": "9",
                 "gf": 8,
-                "gc": 24,
-                "dg": -16
+                "gc": 26,
+                "dg": -18
             },
             {
                 "posicion": "19",
@@ -4075,7 +4075,7 @@
                 "nombre": "Kylian Mbappé",
                 "equipo": "Real Madrid",
                 "escudo": "https://statics-files.tycsports.com/escudos/39.png",
-                "goles": 14
+                "goles": 15
             },
             {
                 "nombre": "Mohamed Zabiri",

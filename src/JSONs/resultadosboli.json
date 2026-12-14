@@ -2383,51 +2383,51 @@
             },
             {
                 "fecha_torneo": "Fecha 30",
-                "fecha": "13/12/2026 17:00 HS",
+                "fecha": "13/12/2026 17:00 HS Finalizado",
                 "local": "SAB",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/11267.png?v=6",
                 "visitante": "BOL",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/70.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 30",
-                "fecha": "13/12/2026 17:00 HS",
+                "fecha": "13/12/2026 17:00 HS Finalizado",
                 "local": "RPO",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/233.png?v=6",
                 "visitante": "ALW",
-                "goles_visita": "-",
+                "goles_visita": "3",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/3254.png?v=6"
             }
         ],
         "tabla_posiciones": [
             {
                 "posicion": "1",
-                "escudo": "https://statics-files.tycsports.com/escudos/70.png?v=6",
-                "equipo": "Bolívar",
-                "puntos": "67",
-                "pj": "29",
+                "escudo": "https://statics-files.tycsports.com/escudos/3254.png?v=6",
+                "equipo": "Always Ready",
+                "puntos": "70",
+                "pj": "30",
                 "pg": "21",
-                "pe": "4",
-                "pp": "4",
-                "gf": 68,
-                "gc": 29,
-                "dg": 39
+                "pe": "7",
+                "pp": "2",
+                "gf": 80,
+                "gc": 22,
+                "dg": 58
             },
             {
                 "posicion": "2",
-                "escudo": "https://statics-files.tycsports.com/escudos/3254.png?v=6",
-                "equipo": "Always Ready",
-                "puntos": "67",
-                "pj": "29",
-                "pg": "20",
-                "pe": "7",
-                "pp": "2",
-                "gf": 77,
-                "gc": 21,
-                "dg": 56
+                "escudo": "https://statics-files.tycsports.com/escudos/70.png?v=6",
+                "equipo": "Bolívar",
+                "puntos": "68",
+                "pj": "30",
+                "pg": "21",
+                "pe": "5",
+                "pp": "4",
+                "gf": 69,
+                "gc": 30,
+                "dg": 39
             },
             {
                 "posicion": "3",
@@ -2447,13 +2447,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/233.png?v=6",
                 "equipo": "Real Potosí",
                 "puntos": "49",
-                "pj": "29",
+                "pj": "30",
                 "pg": "13",
                 "pe": "10",
-                "pp": "6",
-                "gf": 38,
-                "gc": 21,
-                "dg": 17
+                "pp": "7",
+                "gf": 39,
+                "gc": 24,
+                "dg": 15
             },
             {
                 "posicion": "5",
@@ -2563,13 +2563,13 @@
                 "posicion": "13",
                 "escudo": "https://statics-files.tycsports.com/escudos/11267.png?v=6",
                 "equipo": "San Antonio",
-                "puntos": "30",
-                "pj": "29",
+                "puntos": "31",
+                "pj": "30",
                 "pg": "9",
-                "pe": "3",
+                "pe": "4",
                 "pp": "17",
-                "gf": 30,
-                "gc": 59,
+                "gf": 31,
+                "gc": 60,
                 "dg": -29
             },
             {
@@ -2617,7 +2617,7 @@
                 "nombre": "Enrique Triverio",
                 "equipo": "Always Ready",
                 "escudo": "https://statics-files.tycsports.com/escudos/3254.png",
-                "goles": 23
+                "goles": 24
             },
             {
                 "nombre": "Juan Fajardo",
@@ -2662,6 +2662,12 @@
                 "goles": 10
             },
             {
+                "nombre": "Adalid Terrazas",
+                "equipo": "San Antonio Bulo Bulo",
+                "escudo": "https://statics-files.tycsports.com/escudos/11267.png",
+                "goles": 10
+            },
+            {
                 "nombre": "Gabriel Sotomayor",
                 "equipo": "The Strongest",
                 "escudo": "https://statics-files.tycsports.com/escudos/74.png",
@@ -2671,12 +2677,6 @@
                 "nombre": "Juan Godoy",
                 "equipo": "Always Ready",
                 "escudo": "https://statics-files.tycsports.com/escudos/3254.png",
-                "goles": 9
-            },
-            {
-                "nombre": "Adrián Estacio",
-                "equipo": "The Strongest",
-                "escudo": "https://statics-files.tycsports.com/escudos/74.png",
                 "goles": 9
             }
         ]

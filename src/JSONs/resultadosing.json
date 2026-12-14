@@ -1473,22 +1473,22 @@
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "13/12/2026 13:30 HS",
+                "fecha": "13/12/2026 13:30 HS Finalizado",
                 "local": "COV",
-                "goles_local": "-",
+                "goles_local": "0",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/7584.png?v=6",
                 "visitante": "ASV",
-                "goles_visita": "-",
+                "goles_visita": "6",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/559.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "13/12/2026 16:00 HS",
+                "fecha": "13/12/2026 16:00 HS Finalizado",
                 "local": "CRY",
-                "goles_local": "-",
+                "goles_local": "2",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/2183.png?v=6",
                 "visitante": "MAN",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/568.png?v=6"
             },
             {
@@ -3896,6 +3896,19 @@
             },
             {
                 "posicion": "8",
+                "escudo": "https://statics-files.tycsports.com/escudos/559.png?v=6",
+                "equipo": "Aston Villa",
+                "puntos": "22",
+                "pj": "15",
+                "pg": "5",
+                "pe": "7",
+                "pp": "3",
+                "gf": 27,
+                "gc": 23,
+                "dg": 4
+            },
+            {
+                "posicion": "9",
                 "escudo": "https://statics-files.tycsports.com/escudos/570.png?v=6",
                 "equipo": "Newcastle United",
                 "puntos": "22",
@@ -3908,7 +3921,7 @@
                 "dg": 1
             },
             {
-                "posicion": "9",
+                "posicion": "10",
                 "escudo": "https://statics-files.tycsports.com/escudos/5376.png?v=6",
                 "equipo": "Bournemouth",
                 "puntos": "22",
@@ -3921,7 +3934,7 @@
                 "dg": 0
             },
             {
-                "posicion": "10",
+                "posicion": "11",
                 "escudo": "https://statics-files.tycsports.com/escudos/1261.png?v=6",
                 "equipo": "Hull City",
                 "puntos": "21",
@@ -3934,7 +3947,7 @@
                 "dg": 5
             },
             {
-                "posicion": "11",
+                "posicion": "12",
                 "escudo": "https://statics-files.tycsports.com/escudos/574.png?v=6",
                 "equipo": "Tottenham",
                 "puntos": "20",
@@ -3945,19 +3958,6 @@
                 "gf": 16,
                 "gc": 13,
                 "dg": 3
-            },
-            {
-                "posicion": "12",
-                "escudo": "https://statics-files.tycsports.com/escudos/559.png?v=6",
-                "equipo": "Aston Villa",
-                "puntos": "19",
-                "pj": "14",
-                "pg": "4",
-                "pe": "7",
-                "pp": "3",
-                "gf": 21,
-                "gc": 23,
-                "dg": -2
             },
             {
                 "posicion": "13",
@@ -3990,13 +3990,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/7584.png?v=6",
                 "equipo": "Coventry City",
                 "puntos": "15",
-                "pj": "14",
+                "pj": "15",
                 "pg": "5",
                 "pe": "0",
-                "pp": "9",
+                "pp": "10",
                 "gf": 16,
-                "gc": 27,
-                "dg": -11
+                "gc": 33,
+                "dg": -17
             },
             {
                 "posicion": "16",
@@ -4042,26 +4042,26 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/568.png?v=6",
                 "equipo": "Manchester United",
                 "puntos": "11",
-                "pj": "14",
+                "pj": "15",
                 "pg": "2",
                 "pe": "5",
-                "pp": "7",
-                "gf": 18,
-                "gc": 30,
-                "dg": -12
+                "pp": "8",
+                "gf": 19,
+                "gc": 32,
+                "dg": -13
             },
             {
                 "posicion": "20",
                 "escudo": "https://statics-files.tycsports.com/escudos/2183.png?v=6",
                 "equipo": "Crystal Palace",
-                "puntos": "8",
-                "pj": "14",
-                "pg": "2",
+                "puntos": "11",
+                "pj": "15",
+                "pg": "3",
                 "pe": "2",
                 "pp": "10",
-                "gf": 18,
-                "gc": 35,
-                "dg": -17
+                "gf": 20,
+                "gc": 36,
+                "dg": -16
             }
         ],
         "goleadores": [
@@ -4070,6 +4070,12 @@
                 "equipo": "Manchester City",
                 "escudo": "https://statics-files.tycsports.com/escudos/567.png",
                 "goles": 13
+            },
+            {
+                "nombre": "Nicolas Jackson",
+                "equipo": "Aston Villa",
+                "escudo": "https://statics-files.tycsports.com/escudos/559.png",
+                "goles": 9
             },
             {
                 "nombre": "Thierno Barry",
@@ -4090,6 +4096,12 @@
                 "goles": 7
             },
             {
+                "nombre": "Alysson Edward",
+                "equipo": "Aston Villa",
+                "escudo": "https://statics-files.tycsports.com/escudos/559.png",
+                "goles": 6
+            },
+            {
                 "nombre": "Morgan Rogers",
                 "equipo": "Chelsea",
                 "escudo": "https://statics-files.tycsports.com/escudos/563.png",
@@ -4108,12 +4120,6 @@
                 "goles": 6
             },
             {
-                "nombre": "Nicolas Jackson",
-                "equipo": "Aston Villa",
-                "escudo": "https://statics-files.tycsports.com/escudos/559.png",
-                "goles": 6
-            },
-            {
                 "nombre": "Harvey Barnes",
                 "equipo": "Newcastle United",
                 "escudo": "https://statics-files.tycsports.com/escudos/570.png",
@@ -4124,12 +4130,6 @@
                 "equipo": "Hull City",
                 "escudo": "https://statics-files.tycsports.com/escudos/1261.png",
                 "goles": 6
-            },
-            {
-                "nombre": "Keane Lewis-Potter",
-                "equipo": "Brentford",
-                "escudo": "https://statics-files.tycsports.com/escudos/5377.png",
-                "goles": 5
             }
         ]
     }
