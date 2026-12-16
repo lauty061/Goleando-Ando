@@ -1493,12 +1493,12 @@
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "14/12/2026 17:00 HS",
+                "fecha": "14/12/2026 17:00 HS Finalizado",
                 "local": "HUL",
-                "goles_local": "-",
+                "goles_local": "2",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/1261.png?v=6",
                 "visitante": "TOT",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/574.png?v=6"
             },
             {
@@ -3870,6 +3870,19 @@
             },
             {
                 "posicion": "6",
+                "escudo": "https://statics-files.tycsports.com/escudos/1261.png?v=6",
+                "equipo": "Hull City",
+                "puntos": "24",
+                "pj": "15",
+                "pg": "6",
+                "pe": "6",
+                "pp": "3",
+                "gf": 21,
+                "gc": 14,
+                "dg": 7
+            },
+            {
+                "posicion": "7",
                 "escudo": "https://statics-files.tycsports.com/escudos/2184.png?v=6",
                 "equipo": "Leeds United",
                 "puntos": "24",
@@ -3882,7 +3895,7 @@
                 "dg": 7
             },
             {
-                "posicion": "7",
+                "posicion": "8",
                 "escudo": "https://statics-files.tycsports.com/escudos/563.png?v=6",
                 "equipo": "Chelsea",
                 "puntos": "23",
@@ -3895,7 +3908,7 @@
                 "dg": 3
             },
             {
-                "posicion": "8",
+                "posicion": "9",
                 "escudo": "https://statics-files.tycsports.com/escudos/559.png?v=6",
                 "equipo": "Aston Villa",
                 "puntos": "22",
@@ -3908,7 +3921,7 @@
                 "dg": 4
             },
             {
-                "posicion": "9",
+                "posicion": "10",
                 "escudo": "https://statics-files.tycsports.com/escudos/570.png?v=6",
                 "equipo": "Newcastle United",
                 "puntos": "22",
@@ -3921,7 +3934,7 @@
                 "dg": 1
             },
             {
-                "posicion": "10",
+                "posicion": "11",
                 "escudo": "https://statics-files.tycsports.com/escudos/5376.png?v=6",
                 "equipo": "Bournemouth",
                 "puntos": "22",
@@ -3934,30 +3947,17 @@
                 "dg": 0
             },
             {
-                "posicion": "11",
-                "escudo": "https://statics-files.tycsports.com/escudos/1261.png?v=6",
-                "equipo": "Hull City",
-                "puntos": "21",
-                "pj": "14",
-                "pg": "5",
-                "pe": "6",
-                "pp": "3",
-                "gf": 19,
-                "gc": 14,
-                "dg": 5
-            },
-            {
                 "posicion": "12",
                 "escudo": "https://statics-files.tycsports.com/escudos/574.png?v=6",
                 "equipo": "Tottenham",
                 "puntos": "20",
-                "pj": "14",
+                "pj": "15",
                 "pg": "5",
                 "pe": "5",
-                "pp": "4",
+                "pp": "5",
                 "gf": 16,
-                "gc": 13,
-                "dg": 3
+                "gc": 15,
+                "dg": 1
             },
             {
                 "posicion": "13",
@@ -4096,6 +4096,12 @@
                 "goles": 7
             },
             {
+                "nombre": "McBurnie, O.",
+                "equipo": "Hull City",
+                "escudo": "https://statics-files.tycsports.com/escudos/1261.png",
+                "goles": 7
+            },
+            {
                 "nombre": "Alysson Edward",
                 "equipo": "Aston Villa",
                 "escudo": "https://statics-files.tycsports.com/escudos/559.png",
@@ -4123,12 +4129,6 @@
                 "nombre": "Harvey Barnes",
                 "equipo": "Newcastle United",
                 "escudo": "https://statics-files.tycsports.com/escudos/570.png",
-                "goles": 6
-            },
-            {
-                "nombre": "McBurnie, O.",
-                "equipo": "Hull City",
-                "escudo": "https://statics-files.tycsports.com/escudos/1261.png",
                 "goles": 6
             }
         ]

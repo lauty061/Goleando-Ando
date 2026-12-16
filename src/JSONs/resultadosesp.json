@@ -1593,12 +1593,12 @@
             },
             {
                 "fecha_torneo": "Fecha 16",
-                "fecha": "14/12/2026 17:00 HS",
+                "fecha": "14/12/2026 17:00 HS Finalizado",
                 "local": "ESP",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/34.png?v=6",
                 "visitante": "CEL",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/162.png?v=6"
             },
             {
@@ -1673,6 +1673,16 @@
             },
             {
                 "fecha_torneo": "Fecha 17",
+                "fecha": "20/12/2026 14:30 HS",
+                "local": "GET",
+                "goles_local": "-",
+                "escudo_local": "https://statics-files.tycsports.com/escudos/24.png?v=6",
+                "visitante": "LEV",
+                "goles_visita": "-",
+                "escudo_visita": "https://statics-files.tycsports.com/escudos/35.png?v=6"
+            },
+            {
+                "fecha_torneo": "Fecha 17",
                 "fecha": "20/12/2026 17:00 HS",
                 "local": "DEP",
                 "goles_local": "-",
@@ -1680,16 +1690,6 @@
                 "visitante": "RMA",
                 "goles_visita": "-",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/39.png?v=6"
-            },
-            {
-                "fecha_torneo": "Fecha 17",
-                "fecha": "20/12/2026 HS",
-                "local": "GET",
-                "goles_local": "-",
-                "escudo_local": "https://statics-files.tycsports.com/escudos/24.png?v=6",
-                "visitante": "LEV",
-                "goles_visita": "-",
-                "escudo_visita": "https://statics-files.tycsports.com/escudos/35.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 17",
@@ -3961,6 +3961,19 @@
             },
             {
                 "posicion": "13",
+                "escudo": "https://statics-files.tycsports.com/escudos/34.png?v=6",
+                "equipo": "Espanyol",
+                "puntos": "18",
+                "pj": "16",
+                "pg": "4",
+                "pe": "6",
+                "pp": "6",
+                "gf": 17,
+                "gc": 17,
+                "dg": 0
+            },
+            {
+                "posicion": "14",
                 "escudo": "https://statics-files.tycsports.com/escudos/3310.png?v=6",
                 "equipo": "Rayo Vallecano",
                 "puntos": "18",
@@ -3971,19 +3984,6 @@
                 "gf": 18,
                 "gc": 30,
                 "dg": -12
-            },
-            {
-                "posicion": "14",
-                "escudo": "https://statics-files.tycsports.com/escudos/34.png?v=6",
-                "equipo": "Espanyol",
-                "puntos": "17",
-                "pj": "15",
-                "pg": "4",
-                "pe": "5",
-                "pp": "6",
-                "gf": 16,
-                "gc": 16,
-                "dg": 0
             },
             {
                 "posicion": "15",
@@ -4002,13 +4002,13 @@
                 "posicion": "16",
                 "escudo": "https://statics-files.tycsports.com/escudos/162.png?v=6",
                 "equipo": "Celta",
-                "puntos": "13",
-                "pj": "15",
+                "puntos": "14",
+                "pj": "16",
                 "pg": "2",
-                "pe": "7",
+                "pe": "8",
                 "pp": "6",
-                "gf": 13,
-                "gc": 18,
+                "gf": 14,
+                "gc": 19,
                 "dg": -5
             },
             {

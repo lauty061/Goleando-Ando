@@ -1183,22 +1183,22 @@
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "13/12/2026 09:00 HS",
+                "fecha": "13/12/2026 09:00 HS Finalizado",
                 "local": "RIV",
-                "goles_local": "-",
+                "goles_local": "4",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/6141.png?v=6",
                 "visitante": "BEL",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/10937.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "13/12/2026 17:00 HS",
+                "fecha": "13/12/2026 17:00 HS Finalizado",
                 "local": "SAN",
-                "goles_local": "-",
+                "goles_local": "6",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/6144.png?v=6",
                 "visitante": "LAN",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/8138.png?v=6"
             },
             {
@@ -1228,6 +1228,19 @@
             },
             {
                 "posicion": "2",
+                "escudo": "https://statics-files.tycsports.com/escudos/6144.png?v=6",
+                "equipo": "San Lorenzo",
+                "puntos": "31",
+                "pj": "15",
+                "pg": "9",
+                "pe": "4",
+                "pp": "2",
+                "gf": 37,
+                "gc": 14,
+                "dg": 23
+            },
+            {
+                "posicion": "3",
                 "escudo": "https://statics-files.tycsports.com/escudos/11974.png?v=6",
                 "equipo": "Talleres",
                 "puntos": "31",
@@ -1240,7 +1253,7 @@
                 "dg": 14
             },
             {
-                "posicion": "3",
+                "posicion": "4",
                 "escudo": "https://statics-files.tycsports.com/escudos/10938.png?v=6",
                 "equipo": "Banfield",
                 "puntos": "29",
@@ -1251,19 +1264,6 @@
                 "gf": 21,
                 "gc": 10,
                 "dg": 11
-            },
-            {
-                "posicion": "4",
-                "escudo": "https://statics-files.tycsports.com/escudos/6144.png?v=6",
-                "equipo": "San Lorenzo",
-                "puntos": "28",
-                "pj": "14",
-                "pg": "8",
-                "pe": "4",
-                "pp": "2",
-                "gf": 31,
-                "gc": 14,
-                "dg": 17
             },
             {
                 "posicion": "5",
@@ -1293,19 +1293,32 @@
             },
             {
                 "posicion": "7",
-                "escudo": "https://statics-files.tycsports.com/escudos/10937.png?v=6",
-                "equipo": "Belgrano (Cba.)",
-                "puntos": "21",
-                "pj": "14",
-                "pg": "6",
-                "pe": "3",
-                "pp": "5",
-                "gf": 21,
-                "gc": 14,
-                "dg": 7
+                "escudo": "https://statics-files.tycsports.com/escudos/6141.png?v=6",
+                "equipo": "River Plate",
+                "puntos": "23",
+                "pj": "15",
+                "pg": "7",
+                "pe": "2",
+                "pp": "6",
+                "gf": 23,
+                "gc": 23,
+                "dg": 0
             },
             {
                 "posicion": "8",
+                "escudo": "https://statics-files.tycsports.com/escudos/10937.png?v=6",
+                "equipo": "Belgrano (Cba.)",
+                "puntos": "21",
+                "pj": "15",
+                "pg": "6",
+                "pe": "3",
+                "pp": "6",
+                "gf": 22,
+                "gc": 18,
+                "dg": 4
+            },
+            {
+                "posicion": "9",
                 "escudo": "https://statics-files.tycsports.com/escudos/10734.png?v=6",
                 "equipo": "Ferro",
                 "puntos": "21",
@@ -1318,7 +1331,7 @@
                 "dg": 3
             },
             {
-                "posicion": "9",
+                "posicion": "10",
                 "escudo": "https://statics-files.tycsports.com/escudos/8142.png?v=6",
                 "equipo": "SATSAID",
                 "puntos": "21",
@@ -1331,30 +1344,17 @@
                 "dg": -2
             },
             {
-                "posicion": "10",
-                "escudo": "https://statics-files.tycsports.com/escudos/6141.png?v=6",
-                "equipo": "River Plate",
-                "puntos": "20",
-                "pj": "14",
-                "pg": "6",
-                "pe": "2",
-                "pp": "6",
-                "gf": 19,
-                "gc": 22,
-                "dg": -3
-            },
-            {
                 "posicion": "11",
                 "escudo": "https://statics-files.tycsports.com/escudos/8138.png?v=6",
                 "equipo": "Lanús",
                 "puntos": "19",
-                "pj": "14",
+                "pj": "15",
                 "pg": "5",
                 "pe": "4",
-                "pp": "5",
+                "pp": "6",
                 "gf": 11,
-                "gc": 16,
-                "dg": -5
+                "gc": 22,
+                "dg": -11
             },
             {
                 "posicion": "12",
@@ -1424,16 +1424,16 @@
         ],
         "goleadores": [
             {
+                "nombre": "Luciana Zacmon",
+                "equipo": "San Lorenzo",
+                "escudo": "https://statics-files.tycsports.com/escudos/6144.png",
+                "goles": 15
+            },
+            {
                 "nombre": "Victoria Vázquez",
                 "equipo": "San Luis FC",
                 "escudo": "https://statics-files.tycsports.com/escudos/11274.png",
                 "goles": 13
-            },
-            {
-                "nombre": "Luciana Zacmon",
-                "equipo": "San Lorenzo",
-                "escudo": "https://statics-files.tycsports.com/escudos/6144.png",
-                "goles": 11
             },
             {
                 "nombre": "Mercedes Diz",
@@ -1478,15 +1478,15 @@
                 "goles": 6
             },
             {
-                "nombre": "Antonella Estigarribia",
-                "equipo": "Banfield",
-                "escudo": "https://statics-files.tycsports.com/escudos/10938.png",
+                "nombre": "Emily Arias",
+                "equipo": "San Lorenzo",
+                "escudo": "https://statics-files.tycsports.com/escudos/6144.png",
                 "goles": 6
             },
             {
-                "nombre": "Lara Lopez",
-                "equipo": "SATSAID",
-                "escudo": "https://statics-files.tycsports.com/escudos/8142.png",
+                "nombre": "Antonella Estigarribia",
+                "equipo": "Banfield",
+                "escudo": "https://statics-files.tycsports.com/escudos/10938.png",
                 "goles": 6
             }
         ]

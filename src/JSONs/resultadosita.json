@@ -1483,22 +1483,22 @@
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "14/12/2026 14:30 HS",
+                "fecha": "14/12/2026 14:30 HS Finalizado",
                 "local": "ATA",
-                "goles_local": "-",
+                "goles_local": "3",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/45.png?v=6",
                 "visitante": "GEN",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/725.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 15",
-                "fecha": "14/12/2026 16:45 HS",
+                "fecha": "14/12/2026 16:45 HS Finalizado",
                 "local": "JUV",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/52.png?v=6",
                 "visitante": "MON",
-                "goles_visita": "-",
+                "goles_visita": "2",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/10452.png?v=6"
             },
             {
@@ -3886,13 +3886,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/52.png?v=6",
                 "equipo": "Juventus",
                 "puntos": "24",
-                "pj": "14",
+                "pj": "15",
                 "pg": "7",
                 "pe": "3",
-                "pp": "4",
-                "gf": 23,
-                "gc": 15,
-                "dg": 8
+                "pp": "5",
+                "gf": 24,
+                "gc": 17,
+                "dg": 7
             },
             {
                 "posicion": "8",
@@ -3909,6 +3909,19 @@
             },
             {
                 "posicion": "9",
+                "escudo": "https://statics-files.tycsports.com/escudos/45.png?v=6",
+                "equipo": "Atalanta",
+                "puntos": "22",
+                "pj": "15",
+                "pg": "6",
+                "pe": "4",
+                "pp": "5",
+                "gf": 28,
+                "gc": 27,
+                "dg": 1
+            },
+            {
+                "posicion": "10",
                 "escudo": "https://statics-files.tycsports.com/escudos/726.png?v=6",
                 "equipo": "Napoli",
                 "puntos": "20",
@@ -3921,30 +3934,17 @@
                 "dg": 4
             },
             {
-                "posicion": "10",
-                "escudo": "https://statics-files.tycsports.com/escudos/45.png?v=6",
-                "equipo": "Atalanta",
-                "puntos": "19",
-                "pj": "14",
-                "pg": "5",
-                "pe": "4",
-                "pp": "5",
-                "gf": 25,
-                "gc": 27,
-                "dg": -2
-            },
-            {
                 "posicion": "11",
                 "escudo": "https://statics-files.tycsports.com/escudos/725.png?v=6",
                 "equipo": "Genoa",
                 "puntos": "17",
-                "pj": "14",
+                "pj": "15",
                 "pg": "5",
                 "pe": "2",
-                "pp": "7",
+                "pp": "8",
                 "gf": 15,
-                "gc": 22,
-                "dg": -7
+                "gc": 25,
+                "dg": -10
             },
             {
                 "posicion": "12",
@@ -3976,14 +3976,14 @@
                 "posicion": "14",
                 "escudo": "https://statics-files.tycsports.com/escudos/10452.png?v=6",
                 "equipo": "Monza",
-                "puntos": "13",
-                "pj": "14",
-                "pg": "4",
+                "puntos": "16",
+                "pj": "15",
+                "pg": "5",
                 "pe": "1",
                 "pp": "9",
-                "gf": 22,
-                "gc": 29,
-                "dg": -7
+                "gf": 24,
+                "gc": 30,
+                "dg": -6
             },
             {
                 "posicion": "15",
@@ -4081,7 +4081,7 @@
                 "nombre": "Nikola Krstovic",
                 "equipo": "Atalanta",
                 "escudo": "https://statics-files.tycsports.com/escudos/45.png",
-                "goles": 9
+                "goles": 10
             },
             {
                 "nombre": "Marcus Thuram",
