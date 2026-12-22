@@ -1593,12 +1593,12 @@
             },
             {
                 "fecha_torneo": "Fecha 16",
-                "fecha": "21/12/2026 17:00 HS",
+                "fecha": "21/12/2026 17:00 HS Finalizado",
                 "local": "CHE",
-                "goles_local": "-",
+                "goles_local": "0",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/563.png?v=6",
                 "visitante": "ASV",
-                "goles_visita": "-",
+                "goles_visita": "2",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/559.png?v=6"
             },
             {
@@ -3883,6 +3883,19 @@
             },
             {
                 "posicion": "7",
+                "escudo": "https://statics-files.tycsports.com/escudos/559.png?v=6",
+                "equipo": "Aston Villa",
+                "puntos": "25",
+                "pj": "16",
+                "pg": "6",
+                "pe": "7",
+                "pp": "3",
+                "gf": 29,
+                "gc": 23,
+                "dg": 6
+            },
+            {
+                "posicion": "8",
                 "escudo": "https://statics-files.tycsports.com/escudos/570.png?v=6",
                 "equipo": "Newcastle United",
                 "puntos": "25",
@@ -3895,7 +3908,7 @@
                 "dg": 4
             },
             {
-                "posicion": "8",
+                "posicion": "9",
                 "escudo": "https://statics-files.tycsports.com/escudos/1261.png?v=6",
                 "equipo": "Hull City",
                 "puntos": "24",
@@ -3908,20 +3921,20 @@
                 "dg": 6
             },
             {
-                "posicion": "9",
+                "posicion": "10",
                 "escudo": "https://statics-files.tycsports.com/escudos/563.png?v=6",
                 "equipo": "Chelsea",
                 "puntos": "23",
-                "pj": "15",
+                "pj": "16",
                 "pg": "7",
                 "pe": "2",
-                "pp": "6",
+                "pp": "7",
                 "gf": 30,
-                "gc": 27,
-                "dg": 3
+                "gc": 29,
+                "dg": 1
             },
             {
-                "posicion": "10",
+                "posicion": "11",
                 "escudo": "https://statics-files.tycsports.com/escudos/5376.png?v=6",
                 "equipo": "Bournemouth",
                 "puntos": "23",
@@ -3932,19 +3945,6 @@
                 "gf": 22,
                 "gc": 22,
                 "dg": 0
-            },
-            {
-                "posicion": "11",
-                "escudo": "https://statics-files.tycsports.com/escudos/559.png?v=6",
-                "equipo": "Aston Villa",
-                "puntos": "22",
-                "pj": "15",
-                "pg": "5",
-                "pe": "7",
-                "pp": "3",
-                "gf": 27,
-                "gc": 23,
-                "dg": 4
             },
             {
                 "posicion": "12",
@@ -4084,6 +4084,12 @@
                 "goles": 9
             },
             {
+                "nombre": "Alysson Edward",
+                "equipo": "Aston Villa",
+                "escudo": "https://statics-files.tycsports.com/escudos/559.png",
+                "goles": 8
+            },
+            {
                 "nombre": "Harvey Barnes",
                 "equipo": "Newcastle United",
                 "escudo": "https://statics-files.tycsports.com/escudos/570.png",
@@ -4112,12 +4118,6 @@
                 "equipo": "Manchester United",
                 "escudo": "https://statics-files.tycsports.com/escudos/568.png",
                 "goles": 7
-            },
-            {
-                "nombre": "Alysson Edward",
-                "equipo": "Aston Villa",
-                "escudo": "https://statics-files.tycsports.com/escudos/559.png",
-                "goles": 6
             },
             {
                 "nombre": "Morgan Rogers",
