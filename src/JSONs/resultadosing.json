@@ -1703,32 +1703,32 @@
             },
             {
                 "fecha_torneo": "Fecha 18",
-                "fecha": "29/12/2026 16:30 HS",
+                "fecha": "29/12/2026 16:30 HS Finalizado",
                 "local": "HUL",
-                "goles_local": "-",
+                "goles_local": "0",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/1261.png?v=6",
                 "visitante": "LEE",
-                "goles_visita": "-",
+                "goles_visita": "5",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/2184.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 18",
-                "fecha": "29/12/2026 16:30 HS",
+                "fecha": "29/12/2026 16:30 HS Finalizado",
                 "local": "TOT",
-                "goles_local": "-",
+                "goles_local": "1",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/574.png?v=6",
                 "visitante": "BHA",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/4713.png?v=6"
             },
             {
                 "fecha_torneo": "Fecha 18",
-                "fecha": "29/12/2026 17:15 HS",
+                "fecha": "29/12/2026 17:15 HS Finalizado",
                 "local": "EVE",
-                "goles_local": "-",
+                "goles_local": "0",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/564.png?v=6",
                 "visitante": "MCI",
-                "goles_visita": "-",
+                "goles_visita": "0",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/567.png?v=6"
             },
             {
@@ -3820,10 +3820,10 @@
                 "posicion": "2",
                 "escudo": "https://statics-files.tycsports.com/escudos/567.png?v=6",
                 "equipo": "Manchester City",
-                "puntos": "34",
-                "pj": "17",
+                "puntos": "35",
+                "pj": "18",
                 "pg": "10",
-                "pe": "4",
+                "pe": "5",
                 "pp": "3",
                 "gf": 34,
                 "gc": 22,
@@ -3833,17 +3833,30 @@
                 "posicion": "3",
                 "escudo": "https://statics-files.tycsports.com/escudos/4713.png?v=6",
                 "equipo": "Brighton and Hove",
-                "puntos": "33",
-                "pj": "17",
+                "puntos": "34",
+                "pj": "18",
                 "pg": "10",
-                "pe": "3",
+                "pe": "4",
                 "pp": "4",
-                "gf": 36,
-                "gc": 11,
+                "gf": 37,
+                "gc": 12,
                 "dg": 25
             },
             {
                 "posicion": "4",
+                "escudo": "https://statics-files.tycsports.com/escudos/2184.png?v=6",
+                "equipo": "Leeds United",
+                "puntos": "30",
+                "pj": "18",
+                "pg": "8",
+                "pe": "6",
+                "pp": "4",
+                "gf": 27,
+                "gc": 14,
+                "dg": 13
+            },
+            {
+                "posicion": "5",
                 "escudo": "https://statics-files.tycsports.com/escudos/566.png?v=6",
                 "equipo": "Liverpool",
                 "puntos": "30",
@@ -3856,7 +3869,7 @@
                 "dg": 7
             },
             {
-                "posicion": "5",
+                "posicion": "6",
                 "escudo": "https://statics-files.tycsports.com/escudos/559.png?v=6",
                 "equipo": "Aston Villa",
                 "puntos": "28",
@@ -3866,19 +3879,6 @@
                 "pp": "3",
                 "gf": 31,
                 "gc": 23,
-                "dg": 8
-            },
-            {
-                "posicion": "6",
-                "escudo": "https://statics-files.tycsports.com/escudos/2184.png?v=6",
-                "equipo": "Leeds United",
-                "puntos": "27",
-                "pj": "17",
-                "pg": "7",
-                "pe": "6",
-                "pp": "4",
-                "gf": 22,
-                "gc": 14,
                 "dg": 8
             },
             {
@@ -3909,19 +3909,6 @@
             },
             {
                 "posicion": "9",
-                "escudo": "https://statics-files.tycsports.com/escudos/1261.png?v=6",
-                "equipo": "Hull City",
-                "puntos": "25",
-                "pj": "17",
-                "pg": "6",
-                "pe": "7",
-                "pp": "4",
-                "gf": 23,
-                "gc": 17,
-                "dg": 6
-            },
-            {
-                "posicion": "10",
                 "escudo": "https://statics-files.tycsports.com/escudos/570.png?v=6",
                 "equipo": "Newcastle United",
                 "puntos": "25",
@@ -3934,16 +3921,29 @@
                 "dg": 3
             },
             {
+                "posicion": "10",
+                "escudo": "https://statics-files.tycsports.com/escudos/1261.png?v=6",
+                "equipo": "Hull City",
+                "puntos": "25",
+                "pj": "18",
+                "pg": "6",
+                "pe": "7",
+                "pp": "5",
+                "gf": 23,
+                "gc": 22,
+                "dg": 1
+            },
+            {
                 "posicion": "11",
                 "escudo": "https://statics-files.tycsports.com/escudos/574.png?v=6",
                 "equipo": "Tottenham",
-                "puntos": "23",
-                "pj": "17",
+                "puntos": "24",
+                "pj": "18",
                 "pg": "6",
-                "pe": "5",
+                "pe": "6",
                 "pp": "6",
-                "gf": 18,
-                "gc": 17,
+                "gf": 19,
+                "gc": 18,
                 "dg": 1
             },
             {
@@ -3961,6 +3961,19 @@
             },
             {
                 "posicion": "13",
+                "escudo": "https://statics-files.tycsports.com/escudos/564.png?v=6",
+                "equipo": "Everton",
+                "puntos": "19",
+                "pj": "18",
+                "pg": "4",
+                "pe": "7",
+                "pp": "7",
+                "gf": 18,
+                "gc": 25,
+                "dg": -7
+            },
+            {
+                "posicion": "14",
                 "escudo": "https://statics-files.tycsports.com/escudos/3295.png?v=6",
                 "equipo": "Nottingham Forest",
                 "puntos": "18",
@@ -3971,19 +3984,6 @@
                 "gf": 17,
                 "gc": 23,
                 "dg": -6
-            },
-            {
-                "posicion": "14",
-                "escudo": "https://statics-files.tycsports.com/escudos/564.png?v=6",
-                "equipo": "Everton",
-                "puntos": "18",
-                "pj": "17",
-                "pg": "4",
-                "pe": "6",
-                "pp": "7",
-                "gf": 18,
-                "gc": 25,
-                "dg": -7
             },
             {
                 "posicion": "15",
@@ -4081,7 +4081,7 @@
                 "nombre": "Dominic Calvert-Lewin",
                 "equipo": "Leeds United",
                 "escudo": "https://statics-files.tycsports.com/escudos/2184.png",
-                "goles": 9
+                "goles": 10
             },
             {
                 "nombre": "Alysson Edward",
