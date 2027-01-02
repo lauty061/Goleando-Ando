@@ -1803,12 +1803,12 @@
             },
             {
                 "fecha_torneo": "Fecha 19",
-                "fecha": "01/01/2027 17:00 HS",
+                "fecha": "01/01/2027 17:00 HS Finalizado",
                 "local": "LEE",
-                "goles_local": "-",
+                "goles_local": "3",
                 "escudo_local": "https://statics-files.tycsports.com/escudos/2184.png?v=6",
                 "visitante": "EVE",
-                "goles_visita": "-",
+                "goles_visita": "1",
                 "escudo_visita": "https://statics-files.tycsports.com/escudos/564.png?v=6"
             },
             {
@@ -3844,6 +3844,19 @@
             },
             {
                 "posicion": "4",
+                "escudo": "https://statics-files.tycsports.com/escudos/2184.png?v=6",
+                "equipo": "Leeds United",
+                "puntos": "33",
+                "pj": "19",
+                "pg": "9",
+                "pe": "6",
+                "pp": "4",
+                "gf": 30,
+                "gc": 15,
+                "dg": 15
+            },
+            {
+                "posicion": "5",
                 "escudo": "https://statics-files.tycsports.com/escudos/566.png?v=6",
                 "equipo": "Liverpool",
                 "puntos": "33",
@@ -3854,19 +3867,6 @@
                 "gf": 29,
                 "gc": 19,
                 "dg": 10
-            },
-            {
-                "posicion": "5",
-                "escudo": "https://statics-files.tycsports.com/escudos/2184.png?v=6",
-                "equipo": "Leeds United",
-                "puntos": "30",
-                "pj": "18",
-                "pg": "8",
-                "pe": "6",
-                "pp": "4",
-                "gf": 27,
-                "gc": 14,
-                "dg": 13
             },
             {
                 "posicion": "6",
@@ -3977,13 +3977,13 @@
                 "escudo": "https://statics-files.tycsports.com/escudos/564.png?v=6",
                 "equipo": "Everton",
                 "puntos": "19",
-                "pj": "18",
+                "pj": "19",
                 "pg": "4",
                 "pe": "7",
-                "pp": "7",
-                "gf": 18,
-                "gc": 25,
-                "dg": -7
+                "pp": "8",
+                "gf": 19,
+                "gc": 28,
+                "dg": -9
             },
             {
                 "posicion": "15",
@@ -4072,6 +4072,12 @@
                 "goles": 16
             },
             {
+                "nombre": "Dominic Calvert-Lewin",
+                "equipo": "Leeds United",
+                "escudo": "https://statics-files.tycsports.com/escudos/2184.png",
+                "goles": 11
+            },
+            {
                 "nombre": "Nicolas Jackson",
                 "equipo": "Aston Villa",
                 "escudo": "https://statics-files.tycsports.com/escudos/559.png",
@@ -4081,12 +4087,6 @@
                 "nombre": "Harvey Barnes",
                 "equipo": "Newcastle United",
                 "escudo": "https://statics-files.tycsports.com/escudos/570.png",
-                "goles": 10
-            },
-            {
-                "nombre": "Dominic Calvert-Lewin",
-                "equipo": "Leeds United",
-                "escudo": "https://statics-files.tycsports.com/escudos/2184.png",
                 "goles": 10
             },
             {
